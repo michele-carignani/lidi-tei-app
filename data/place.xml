@@ -1,0 +1,539 @@
+<?teipublisher template="view.html"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>List of places</title>
+            </titleStmt>
+            <publicationStmt>
+                <p/>
+            </publicationStmt>
+            <sourceDesc>
+                <listPlace>
+                    <place xml:id="sparta">
+                        <placeName>Sparta</placeName>
+                    </place>
+                    <place xml:id="bacoli">
+                        <placeName>Bacoli</placeName>
+                    </place>
+                    <place xml:id="peloro" sameAs="https://pleiades.stoa.org/places/462416">
+                        <placeName>Capo Peloro</placeName>
+                    </place>
+                    <place xml:id="ionio">
+                        <placeName>mare Ionio</placeName>
+                    </place>
+                    <place xml:id="taormina" sameAs="https://pleiades.stoa.org/places/462506">
+                        <placeName>Taormina</placeName>
+                    </place>
+                    <place xml:id="messina" sameAs="https://pleiades.stoa.org/places/462538">
+                        <placeName>Messina</placeName>
+                    </place>
+                    <place xml:id="ponza" sameAs="https://pleiades.stoa.org/places/433041">
+                        <placeName>Ponza</placeName>
+                    </place>
+                    <place xml:id="tripi" sameAs="https://pleiades.stoa.org/places/462062">
+                        <placeName>Tripi</placeName>
+                    </place>
+                    <place xml:id="viareatina">
+                        <placeName>Via Reatina</placeName>
+                    </place>
+                    <place xml:id="corinto" sameAs="https://pleiades.stoa.org/places/570182">
+                        <placeName>Corinto</placeName>
+                    </place>
+                    <place xml:id="anzio" sameAs="https://pleiades.stoa.org/places/422837">
+                        <placeName>Anzio</placeName>
+                    </place>
+                    <place xml:id="lazion" sameAs="https://pleiades.stoa.org/places/432901">
+                        <placeName>Lazio Nuovo</placeName>
+                    </place>
+                    <place xml:id="sabina" sameAs="https://pleiades.stoa.org/places/423028">
+                        <placeName>Sabina</placeName>
+                    </place>
+                    <place xml:id="tessaglia" sameAs="https://pleiades.stoa.org/places/1332">
+                        <placeName>Tessaglia</placeName>
+                    </place>
+                    <place xml:id="peneo" sameAs="https://pleiades.stoa.org/places/541022">
+                        <placeName>Fiume Peneo</placeName>
+                    </place>
+                    <place xml:id="velino" sameAs="https://pleiades.stoa.org/places/413047">
+                        <placeName>Fiume Velino</placeName>
+                    </place>
+                    <place xml:id="gallia" sameAs="https://pleiades.stoa.org/places/993">
+                        <placeName>Gallia</placeName> <!-- comata -->
+                    </place>
+                    <place xml:id="augst" sameAs="https://pleiades.stoa.org/places/177494">
+                        <placeName>Augst</placeName>
+                    </place>
+                    <place xml:id="galliabel" sameAs="https://pleiades.stoa.org/places/981511">
+                        <placeName>Gallia Belgica</placeName>
+                    </place>
+                    <place xml:id="brescello" sameAs="https://pleiades.stoa.org/places/383602">
+                        <placeName>Brescello</placeName>
+                    </place>
+                    <place xml:id="crotone" sameAs="https://pleiades.stoa.org/places/452317">
+                        <placeName>Crotone</placeName>
+                    </place>
+                    <place xml:id="smariafuori_rav">
+                        <placeName>Chiesa di Santa Maria in Porto Fuori</placeName>
+                    </place>
+                    <place xml:id="spietroinvincoli_rav">
+                        <placeName>Villa di San Pietro in Vincoli</placeName> <!-- villa romana ? -->
+                    </place>
+                    <place xml:id="ssevero_cla"> <!-- in classe, ditrutta -->
+                        <placeName>Basilica di San Severo</placeName> 
+                    </place>
+                    <place xml:id="smariarot_rav" sameAs="imperium.ahlfeldt.se/places/42593">
+                        <placeName>Chiesa di Santa Maria Rotonda</placeName> <!-- mausoleo di teodorico -->
+                    </place>
+                    <place xml:id="spagna" sameAs="https://pleiades.stoa.org/places/1027">
+                        <placeName>Spagna</placeName>
+                    </place>
+                    <place xml:id="betica" sameAs="https://pleiades.stoa.org/places/862">
+                        <placeName>Betica</placeName>
+                    </place>
+                    <place xml:id="duomo_rav">
+                        <placeName>Cattedrale della Risurrezione di Nostro Signore Gesù Cristo</placeName>
+                    </place>
+                    <place xml:id="sandrea_rav" sameAs="imperium.ahlfeldt.se/places/42594">
+                        <placeName>Cappella di Sant'Andrea</placeName>
+                    </place>
+                    <place xml:id="aquileia" sameAs="https://pleiades.stoa.org/places/187290">
+                        <placeName>Aquileia</placeName>
+                    </place>
+                    <place xml:id="foro_augusto" sameAs="https://pleiades.stoa.org/places/47606496">
+                        <placeName>Foro Augusto</placeName>
+                    </place>
+                    <place xml:id="foro_traiano" sameAs="https://pleiades.stoa.org/places/250091860">
+                        <placeName>Foro Traiano</placeName>
+                    </place>
+                    <place xml:id="foro_romano" sameAs="https://pleiades.stoa.org/places/502866838">
+                        <placeName>Foro Romano</placeName>
+                    </place>
+                    <place xml:id="meduaco">
+                        <placeName>Fiume Meduaco</placeName>
+                    </place>
+                    <place xml:id="tartaro" sameAs="https://pleiades.stoa.org/places/393502">
+                        <placeName>Fiume Tartaro</placeName>
+                    </place>
+                    <place xml:id="adige" sameAs="https://pleiades.stoa.org/places/393383">
+                        <placeName>Fiume Adige</placeName>
+                    </place>
+                    <place xml:id="choggia" sameAs="https://pleiades.stoa.org/places/397892">
+                        <placeName>Chioggia</placeName>
+                    </place>
+                    <place xml:id="inghilterra" sameAs="https://pleiades.stoa.org/places/20419">
+                        <placeName>Inghilterra</placeName>
+                    </place>
+                    <place xml:id="sfrancesco_rav">
+                        <placeName>Basilica di San Francesco</placeName>
+                    </place>
+                    <place xml:id="svitale_rav" sameAs="http://imperium.ahlfeldt.se/places/16647">
+                        <placeName>Basilica di San Vitale</placeName>
+                    </place>
+                    <place xml:id="europa">
+                        <placeName>Europa</placeName>
+                    </place>
+                    <place xml:id="grecia">
+                        <placeName>Grecia</placeName>
+                    </place>
+                    <place xml:id="miseno" sameAs="https://pleiades.stoa.org/places/432942">
+                        <placeName>Miseno</placeName>
+                    </place>
+                    <place xml:id="oppio">
+                        <placeName>Mare Oppio campano</placeName>
+                    </place>
+                    <place xml:id="dalmazia" sameAs="https://pleiades.stoa.org/places/197240">
+                        <placeName>Dalmazia</placeName>
+                    </place>
+                    <place xml:id="pannonia" sameAs="https://database.census.de/#/detail/162222 ">
+                        <placeName>Pannonia</placeName>
+                    </place>
+                    <place xml:id="apollinnare_nuovo" sameAs="imperium.ahlfeldt.se/places/16648">
+                        <placeName>Basilicia di Sant'Apollinare nuovo</placeName>
+                        <note>La basilica  nel VI secolo fu consacrata a San Martino di Tours (era denominata San Martino in Cielo d'Oro). L'attuale denominazione della basilica risale al IX secolo</note>
+                    </place>
+                    <place xml:id="sagnese_rav"> <!-- Ravenna, abbrev? -->
+                        <placeName>Basilica di Sant'Agnese</placeName>
+                    </place>
+                    <place xml:id="sagata_rav"> <!-- Ravenna -->
+                        <placeName>Basilica di Sant'Agata</placeName>
+                    </place>
+                    <place xml:id="portiolo">
+                        <placeName>Vico Portiolo</placeName>
+                    </place>
+                    <place xml:id="vialata">
+                        <placeName>Via Lata</placeName>
+                    </place>
+                    <place xml:id="milano">
+                        <placeName>Milano</placeName>
+                    </place>
+                    <place xml:id="ferrara">
+                        <placeName>Ferrara</placeName>
+                    </place>
+                    <place xml:id="forlì" sameAs="https://pleiades.stoa.org/places/393426">
+                        <placeName>Forlì</placeName>
+                    </place>
+                    <place xml:id="montone">
+                        <placeName>Fiume Montone</placeName>
+                    </place>
+                    <place xml:id="pavia" sameAs="https://pleiades.stoa.org/places/383798">
+                        <placeName>Pavia</placeName>
+                    </place>
+                    <place xml:id="classe" sameAs="https://pleiades.stoa.org/places/393404">
+                        <placeName>Classe</placeName>
+                    </place>
+                    <place xml:id="comacchio" sameAs="https://pleiades.stoa.org/places/393402">
+                        <placeName>Comacchio</placeName>
+                    </place>
+                    <place xml:id="lucca" sameAs="https://pleiades.stoa.org/places/403234">
+                        <placeName>Lucca</placeName>
+                    </place>
+                    <place xml:id="portoclementino" sameAs="https://pleiades.stoa.org/places/413157">
+                        <placeName>Porto Clementino</placeName> <!-- gravisco -->
+                    </place>
+                    <place xml:id="tarquinia" sameAs="https://pleiades.stoa.org/places/413332">
+                        <placeName>Tarquinia</placeName>
+                    </place>
+                    <place xml:id="santasevera" sameAs="https://pleiades.stoa.org/places/433061">
+                        <placeName>Santa Severa</placeName>
+                    </place>
+                    <place xml:id="soratte">
+                        <placeName>Monte Soratte</placeName>
+                    </place>
+                    <place xml:id="senigallia" sameAs="https://pleiades.stoa.org/places/413310">
+                        <placeName>Senigallia</placeName>
+                    </place>
+                    <place xml:id="rimini" sameAs="https://pleiades.stoa.org/places/393379">
+                        <placeName>Rimini</placeName>
+                    </place>
+                    <place xml:id="sarsina" sameAs="https://pleiades.stoa.org/places/413306">
+                        <placeName>Sarsina</placeName>
+                    </place>
+                    <place xml:id="modena" sameAs="https://pleiades.stoa.org/places/383715">
+                        <placeName>Modena</placeName>
+                    </place>
+                    <place xml:id="reggio" sameAs="https://pleiades.stoa.org/places/383755">
+                        <placeName>Reggio Emilia</placeName>
+                    </place>
+                    <place xml:id="bologna" sameAs="https://pleiades.stoa.org/places/393421">
+                        <placeName>Bologna</placeName>
+                    </place>
+                    <place xml:id="egitto">
+                        <placeName>Egitto</placeName>
+                    </place>
+                    <place xml:id="tirreno" sameAs="https://pleiades.stoa.org/places/1356">
+                        <placeName>Mare Tirreno</placeName>
+                    </place>
+                    <place xml:id="pisa">
+                        <placeName>Pisa</placeName>
+                    </place>
+                    <place xml:id="santamarta" sameAs="https://pleiades.stoa.org/places/413184">
+                        <placeName>Santa Marta</placeName> <!-- Feronia -->
+                    </place>
+                    <place xml:id="arezzo" sameAs="https://pleiades.stoa.org/places/413032">
+                        <placeName>Arezzo</placeName>
+                    </place>
+                    <place xml:id="siena" sameAs="https://pleiades.stoa.org/places/413293">
+                        <placeName>Siena</placeName>
+                    </place>
+                    <place xml:id="bolsena" sameAs="https://pleiades.stoa.org/places/413389">
+                        <placeName>Bolsena</placeName>
+                    </place>
+                    <place xml:id="chiusi" sameAs="https://pleiades.stoa.org/places/413096">
+                        <placeName>Chiusi</placeName>
+                    </place>
+                    <place xml:id="cosa" sameAs="https://pleiades.stoa.org/places/413107">
+                        <placeName>Cosa</placeName>
+                    </place>
+                    <place xml:id="populonia" sameAs="https://pleiades.stoa.org/places/403212">
+                        <placeName>Populonia</placeName>
+                    </place>
+                    <place xml:id="cerveteri" sameAs="https://pleiades.stoa.org/places/422859">
+                        <placeName>Cerveteri</placeName>
+                    </place>
+                    <place xml:id="veio" sameAs="https://pleiades.stoa.org/places/423116">
+                        <placeName>Veio</placeName>
+                    </place>
+                    <place xml:id="umbria" sameAs="https://pleiades.stoa.org/places/413360">
+                        <placeName>Umbria</placeName>
+                    </place>
+                    <place xml:id="tevere" sameAs="https://pleiades.stoa.org/places/423080">
+                        <placeName>Fiume Tevere</placeName>
+                    </place>
+                    <place xml:id="viti" sameAs="https://pleiades.stoa.org/places/393517">
+                        <placeName>Fiume Viti</placeName>
+                    </place>
+                    <place xml:id="lamone" sameAs="https://pleiades.stoa.org/places/393375">
+                        <placeName>Fiume Lamone</placeName>
+                    </place>
+                    <place xml:id="savio" sameAs="https://pleiades.stoa.org/places/393490">
+                        <placeName>Fiume Savio</placeName>
+                    </place>
+                    <place xml:id="spina" sameAs="https://pleiades.stoa.org/places/393498">
+                        <placeName>Spina</placeName>
+                    </place>
+                    <place xml:id="adria" sameAs="https://pleiades.stoa.org/places/393436">
+                        <placeName>Adria</placeName>
+                    </place>
+                    <place xml:id="livenza" sameAs="https://pleiades.stoa.org/places/393446">
+                        <placeName>Fiume Livenza</placeName>
+                    </place>
+                    <place xml:id="altino" sameAs="https://pleiades.stoa.org/places/393374">
+                        <placeName>Altino</placeName>
+                    </place>
+                    <place xml:id="padova">
+                        <placeName>Padova</placeName>
+                    </place>
+                    <place xml:id="troia" sameAs="https://pleiades.stoa.org/places/423107">
+                        <placeName>Troia</placeName>
+                    </place>
+                    <place xml:id="ancona">
+                        <placeName>Ancona</placeName>
+                    </place>
+                    <place xml:id="germania">
+                        <placeName>Germania</placeName>
+                    </place>
+                    <place xml:id="circoflaminio" sameAs="https://pleiades.stoa.org/places/158081395">
+                        <placeName>Circo Flaminio</placeName>
+                    </place>
+                    <place xml:id="campidoglio" sameAs="https://pleiades.stoa.org/places/422865">
+                        <placeName>Campidoglio</placeName>
+                    </place>
+                    <place xml:id="creta">
+                        <placeName>Creta</placeName>
+                    </place>
+                    <place xml:id="aquitania" sameAs="">
+                        <placeName>Aquitania</placeName>
+                    </place>
+                    <place xml:id="liburnia" sameAs="https://pleiades.stoa.org/places/197353">
+                        <placeName>Liburnia</placeName>
+                    </place>
+                    <place xml:id="galatia" sameAs="https://pleiades.stoa.org/places/619161">
+                        <placeName>Galatia</placeName>
+                    </place>
+                    <place xml:id="rasocolmo">
+                        <placeName>Capo Rasocolmo</placeName>
+                    </place>
+                    <place xml:id="sala" sameAs="https://pleiades.stoa.org/places/118946">
+                        <placeName>Fiume Sala</placeName>
+                    </place>
+                    <place xml:id="mauretania" sameAs="https://pleiades.stoa.org/places/1119">
+                        <placeName>Mauretania</placeName>
+                    </place>
+                    <place xml:id="africa">
+                        <placeName>Africa</placeName>
+                    </place>
+                    <place xml:id="siria" sameAs="www.trismegistos.org/place/2211">
+                        <placeName>Siria</placeName>
+                    </place>
+                    <place xml:id="rhapanea" sameAs="www.trismegistos.org/place/16601">
+                        <placeName>Rhapanea</placeName>
+                    </place>
+                    <place xml:id="rharion" sameAs="https://pleiades.stoa.org/places/585954">
+                        <placeName>Rharion</placeName>
+                    </place>
+                    <place xml:id="eleusi" sameAs="https://pleiades.stoa.org/places/579920">
+                        <placeName>Eleusi</placeName>
+                    </place>
+                    <place xml:id="raphta" sameAs="https://pleiades.stoa.org/places/39414">
+                        <placeName>Raphta</placeName>
+                    </place>
+                    <place xml:id="rufiji" sameAs="www.trismegistos.org/place/11225">
+                        <placeName>Fiume Rufiji</placeName>
+                    </place>
+                    <place xml:id="messina" sameAs="">
+                        <placeName>Messina</placeName>
+                    </place>
+                    <place xml:id="attica" sameAs="https://pleiades.stoa.org/places/579888">
+                        <placeName>Attica</placeName>
+                    </place>
+                    <place xml:id="ramnunte" sameAs="https://pleiades.stoa.org/places/580097">
+                        <placeName>Ramnunte</placeName>
+                    </place>
+                    <place xml:id="dacia" sameAs="https://pleiades.stoa.org/places/207065">
+                        <placeName>Dacia</placeName>
+                    </place>
+                    <place xml:id="rama" sameAs="https://pleiades.stoa.org/places/678356">
+                        <placeName>Rama</placeName>
+                    </place>
+                    <place xml:id="giudea" sameAs="https://pleiades.stoa.org/places/687934">
+                        <placeName>Giudea</placeName>
+                    </place>
+                    <place xml:id="antibes" sameAs="https://pleiades.stoa.org/places/157812">
+                        <placeName>Antibes</placeName>
+                    </place>
+                    <place xml:id="provenza" sameAs="">
+                        <placeName>Provenza</placeName>
+                    </place>
+                    <place xml:id="achaia" sameAs="https://pleiades.stoa.org/places/981502">
+                        <placeName>Achaia</placeName>
+                    </place>
+                    <place xml:id="panormo" sameAs="https://pleiades.stoa.org/places/570556">
+                        <placeName>Porto Panormo</placeName>
+                    </place>
+                    <place xml:id="epidaurum" sameAs="https://pleiades.stoa.org/places/197263">
+                        <placeName>Epidaurum</placeName>
+                    </place>
+                    <place xml:id="licia" sameAs="https://pleiades.stoa.org/places/638965">
+                        <placeName>Licia</placeName>
+                    </place>
+                    <place xml:id="rey" sameAs="https://pleiades.stoa.org/places/903104">
+                        <placeName>Rey</placeName>
+                    </place>
+                    <place xml:id="media" sameAs="https://pleiades.stoa.org/places/903080">
+                        <placeName>Media</placeName>
+                    </place>
+                    <place xml:id="lech">
+                        <placeName>Fiume Lech</placeName>
+                    </place>
+                    <place xml:id="venezia">
+                        <placeName>Venezia</placeName>
+                    </place>
+                    <place xml:id="verona">
+                        <placeName>Verona</placeName>
+                    </place>
+                    <place xml:id="Como">
+                        <placeName>Como</placeName>
+                    </place>
+                    <place xml:id="como" sameAs="https://pleiades.stoa.org/places/383689">
+                        <placeName>Lago di Como</placeName>
+                    </place>
+                    <place xml:id="inn" sameAs="https://pleiades.stoa.org/places/118547">
+                        <placeName>Fiume Inn</placeName>
+                    </place>
+                    <place xml:id="galliacis" sameAs="www.trismegistos.org/place/42757">
+                        <placeName>Gallia Cisalpina</placeName>
+                    </place>
+                    <place xml:id="reno">
+                        <placeName>Fiume Reno</placeName>
+                    </place>
+                    <place xml:id="danubio" sameAs="https://pleiades.stoa.org/places/226577">
+                        <placeName>Fiume Danubio</placeName>
+                    </place>
+                    <place xml:id="adula">
+                        <placeName>Monte Adula</placeName>
+                    </place>
+                    <place xml:id="atene">
+                        <placeName>Atene</placeName>
+                    </place>
+                    <place xml:id="liguria" sameAs="https://pleiades.stoa.org/places/383698">
+                        <placeName>Liguria</placeName>
+                    </place>
+                    <place xml:id="etruria" sameAs="https://pleiades.stoa.org/places/413122">
+                        <placeName>Etruria</placeName>
+                    </place>
+                    <place xml:id="rodano">
+                        <placeName>Fiume Rodano</placeName>
+                    </place>
+                    <place xml:id="graie" sameAs="https://pleiades.stoa.org/places/167637">
+                        <placeName>Alpi Graie</placeName>
+                    </place>
+                    <place xml:id="euganei">
+                        <placeName>Colli Euganei</placeName>
+                    </place>
+                    <place xml:id="alpi" sameAs="https://pleiades.stoa.org/places/783">
+                        <placeName>Alpi</placeName>
+                    </place>
+                    <place xml:id="toscana">
+                        <placeName>Toscana</placeName>
+                    </place>
+                    <place xml:id="carni" sameAs="https://pleiades.stoa.org/places/187338">
+                        <placeName>Carni</placeName>
+                    </place>
+                    <place xml:id="pola" sameAs="https://pleiades.stoa.org/places/197448">
+                        <placeName>Pola</placeName>
+                    </place>
+                    <place xml:id="viaappia" sameAs="https://pleiades.stoa.org/places/356966898">
+                        <placeName>via Appia</placeName>
+                    </place>
+                    <place xml:id="italia" sameAs="https://pleiades.stoa.org/places/1052">
+                        <placeName>Italia</placeName>
+                    </place>
+                    <place xml:id="gabi" sameAs="https://pleiades.stoa.org/places/422932">
+                        <placeName>Gabi</placeName>
+                    </place>
+                    <place xml:id="zagarolo">
+                        <placeName>Zagarolo</placeName>
+                    </place>
+                    <place xml:id="austria">
+                        <placeName>Austria</placeName>
+                    </place>
+                    <place xml:id="asia">
+                        <placeName>Asia</placeName>
+                    </place>
+                    <place xml:id="arabia" sameAs="https://pleiades.stoa.org/places/991408">
+                        <placeName>Arabia</placeName>
+                        <note>Intesa come provincia tardo romana, post diocleziana</note>
+                    </place>
+                    <place xml:id="babba" sameAs="www.trismegistos.org/place/43373">
+                        <placeName>Babba</placeName>
+                    </place>
+                    <place xml:id="amman" sameAs="www.trismegistos.org/place/2042">
+                        <placeName>Amman</placeName>
+                    </place>
+                    <place xml:id="rabathmoma">
+                        <placeName>Rabathmoma</placeName>
+                    </place>
+                    <place xml:id="Rabba" sameAs="www.trismegistos.org/place/3191">
+                        <placeName>Rabba</placeName>
+                    </place>
+                    <place xml:id="arrabo" sameAs="https://pleiades.stoa.org/places/197140">
+                        <placeName>Fiume Arrabo</placeName>
+                    </place>
+                    <place xml:id="eritreo" sameAs="https://pleiades.stoa.org/places/29713">
+                        <placeName>Mare Eritreo</placeName>
+                    </place>
+                    <place xml:id="arabiafelix" sameAs="https://pleiades.stoa.org/places/746710">
+                        <placeName>Araba Felix</placeName>
+                    </place>
+                    <place xml:id="nomentum" sameAs="https://pleiades.stoa.org/places/422986">
+                        <placeName>Nomentum</placeName>
+                    </place>
+                    <place xml:id="ravenna" sameAs="imperium.ahlfeldt.se/places/1452">
+                        <placeName>Ravenna</placeName>
+                    </place>
+                    <place xml:id="rieti" sameAs="imperium.ahlfeldt.se/places/1527">
+                        <placeName>Rieti</placeName>
+                    </place>
+                    <place xml:id="rezia" sameAs="https://pleiades.stoa.org/places/981547">
+                        <placeName>Rezia</placeName>
+                    </place>
+                    <place xml:id="roma" sameAs="http://imperium.ahlfeldt.se/places/1438">
+                        <placeName>Roma</placeName>
+                    </place>
+                    <place xml:id="sicilia" sameAs="https://pleiades.stoa.org/places/462492">
+                        <placeName>Sicilia</placeName>
+                    </place>
+                    <place xml:id="palestina" type="region" sameAs="https://pleiades.stoa.org/places/687995">
+                        <placeName>Palestina</placeName>
+                    </place>
+                    <place xml:id="po" sameAs="http://imperium.ahlfeldt.se/places/16565" type="river">
+                        <placeName>Po</placeName>
+                    </place>
+                    <place xml:id="deltapo" sameAs="https://pleiades.stoa.org/places/393470">
+                        <placeName>Delta del Po</placeName>
+                    </place>
+                    <place xml:id="adriatico" type="sea" sameAs="https://pleiades.stoa.org/places/1004">
+                        <placeName>Mare Adriatico</placeName>
+                    </place>
+                    <place xml:id="viaflaminia" sameAs="https://pleiades.stoa.org/places/856514595">
+                        <placeName>via Flaminia</placeName>
+                    </place>
+                    <place xml:id="nilo" sameAs="https://pleiades.stoa.org/places/727172">
+                        <placeName>Nilo</placeName>
+                    </place>
+                    <place xml:id="viaprenestina" sameAs="https://pleiades.stoa.org/places/622606468">
+                        <placeName>via Prenestina</placeName>
+                    </place>
+                    <place xml:id="trieste" sameAs="https://pleiades.stoa.org/places/187578">
+                        <placeName>Trieste</placeName>
+                    </place>
+                </listPlace>
+            </sourceDesc>
+        </fileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <p/>
+        </body>
+    </text>
+</TEI>
