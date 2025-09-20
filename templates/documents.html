@@ -15,16 +15,19 @@
                         <pb-restricted group="tei">
                             <pb-ajax url="api/document/${ident}" method="delete" emit="search" event="pb-search-resubmit" confirm="browse.confirmDeletion" quiet="" data-template="pages:parse-params">
                                 <paper-icon-button icon="icons:delete"/>
-                                <h3 slot="title"><pb-i18n key="browse.delete"/></h3>
+                                <h3 slot="title">
+                                    <pb-i18n key="browse.delete"/>
+                                </h3>
                             </pb-ajax>
                         </pb-restricted>
                         <paper-menu-button>
                             <paper-button slot="dropdown-trigger" data-i18n="[title]menu.download.title" title="i18n(download)">
                                 <iron-icon icon="file-download"/>
-                                <span class="label"><pb-i18n key="menu.download.title">Download</pb-i18n></span>
+                                <span class="label">
+                                    <pb-i18n key="menu.download.title">Download</pb-i18n>
+                                </span>
                             </paper-button>
-                            <paper-listbox slot="dropdown-content" data-template="pages:parse-params">
-                                <paper-item data-template="pages:if-supported" data-template-media="print">
+                            <!--paper-item data-template="pages:if-supported" data-template-media="print">
                                     <a href="${app}/print/${ident}" target="_new">Print CSS</a>
                                 </paper-item>
                                 <paper-item data-template="pages:if-supported" data-template-media="latex">
@@ -51,7 +54,8 @@
                                     <pb-download type="epub" src="document1" dialog="downloadDialog" data-template="browse:download-link">
                                         ePUB
                                     </pb-download>
-                                </paper-item>
+                                </paper-item-->
+                            <paper-listbox slot="dropdown-content" data-template="pages:parse-params">
                                 <paper-item>
                                     <pb-edit-xml data-i18n="[title]menu.download.view-tei" title="i18n(view-tei)" path="${path}">
                                         XML

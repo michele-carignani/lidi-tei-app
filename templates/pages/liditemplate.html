@@ -21,7 +21,6 @@
         #view1 {
             flex: 1 1;
             height: var(--pb-view-height);
-            overflow: auto;
         }
 
         .content-body {
@@ -29,6 +28,23 @@
             display: flex;
             justify-content: center;
             padding: 0 20px;
+            
+        }
+        
+        div.view {
+            height: var(--pb-view-height);
+            overflow: scroll;
+        }
+        
+        div.content-body, #view1, div.tei-body2, div.content, div#content {
+            overflow: scroll;
+                        overflow-y: scroll;
+        }
+        
+        #view1 {
+            overflow: scroll;
+            overflow-y: scroll;
+            scrollbar-width: 10px;
         }
 
         .content-body pb-facsimile {
@@ -48,10 +64,11 @@
             }
         }
     </style>
+    <link rel="stylesheet" href="resources/css/lidi10.css"/>
 </head>
 
 <body>
-    <pb-page data-template="pages:pb-page" unresolved="unresolved">
+    <pb-page data-template="pages:pb-page" unresolved="unresolved" theme="resources/css/components.css">
         <pb-document id="document1" data-template="pages:pb-document"/>
         <app-drawer-layout force-narrow="force-narrow">
             <app-drawer data-template="lib:include" data-template-path="templates/drawer.html"/>
@@ -91,7 +108,7 @@
                  </div>
                 </pb-search>
                 <pb-paginate per-page="10" range="5"/>
-                pb-load url="templates/search-results.html"></pb-load>
+                <pb-load url="templates/search-results.html"></pb-load>
                 <pb-load url="api/search"/>
             </main>
             </pb-page-->
@@ -120,8 +137,9 @@
                     </div>
                 <main class="content-body">
                     <pb-view id="view1" src="document1" column-separator=".tei-cb" append-footnotes="append-footnotes" subscribe="transcription" emit="transcription" wait-for="#facsimile"/>
-                    <pb-facsimile id="facsimile" type="image" base-uri="http://localhost:8182/iiif/3/" default-zoom-level="0" show-navigation-control="show-navigation-control" show-navigator="show-navigator" subscribe="transcription"/> 
+                    <pb-facsimile id="facsimile" type="image" base-uri="https://lidi10.cloud/iiif/3/" default-zoom-level="0" show-navigation-control="show-navigation-control" show-navigator="show-navigator" subscribe="transcription"/> 
                 </main>
+                <footer data-template="templates:include" data-template-path="templates/footer.html"/>
             </app-header-layout>
         </app-drawer-layout>
     </pb-page>

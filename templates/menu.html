@@ -2,8 +2,8 @@
     <a href="${app}/index.html" class="logo" data-template="pages:parse-params"/>
     <pb-media-query query="min-width: 1024px">
         <a href="${app}/index.html" data-template="pages:parse-params">Start</a>
-        <a href="${app}/search.html" data-template="pages:parse-params">Search</a>
-        <a href="${app}/place.xml" data-template="pages:parse-params">Explore by place</a>
+        <a href="${app}/search.html" data-template="pages:parse-params">Ricerca</a>
+        <a href="${app}/place.html" data-template="pages:parse-params">Luoghi</a>
         <a href="https://github.com/Giorgiaagostini/LiDi1.0-project" title="View code on GitHub" class="gitlab" target="_blank">
             <img src="resources/images/github.svg"/>
         </a>
@@ -72,7 +72,9 @@
    </pb-media-query>
 
     <!-- Search input-->
-    <pb-search action="${app}/search.html" data-template="pages:parse-params" value="${query}" redirect="redirect"/>
+    <!--pb-search action="${app}/search.html" data-template="pages:parse-params" value="${query}" /-->
+    <!-- Rimosso attributo redirect="redirect" alla pb-search -->
+    
     <pb-media-query query="min-width: 1024px">
        <pb-lang name="lang" data-template="pages:languages"/>
        <pb-login id="login" group="tei"/>
