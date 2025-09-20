@@ -61,7 +61,7 @@ declare function sapi:search($request as map(*)) {
             sapi:show-hits($request, $hits, $request?parameters?doc)
 };
 
-declare %private function sapi:show-hits($request as map(*), $hits as item()*, $docs as xs:string*) {
+declare function sapi:show-hits($request as map(*), $hits as item()*, $docs as xs:string*) {
     response:set-header("pb-total", xs:string(count($hits))),
     response:set-header("pb-start", xs:string($request?parameters?start)),
     for $hit at $p in subsequence($hits, $request?parameters?start, $request?parameters?per-page)
