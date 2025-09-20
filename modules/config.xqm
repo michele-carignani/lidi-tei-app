@@ -141,6 +141,18 @@ declare variable $config:facets := [
                 case "en" return "English"
                 default return $label
         }
+    },
+    map {
+        "dimension": "place",
+        "heading": "facets.places",
+        "max": 10,
+        "hierarchical": false()
+    },
+    map {
+        "dimension": "person",
+        "heading": "facets.people",
+        "max": 10,
+        "hierarchical": false()
     }
 ];
 
