@@ -9,225 +9,197 @@
             </publicationStmt>
             <sourceDesc>
                 <listPerson type="classic_author">
-                    <person xml:id="unknowna">
-                        <persName>Autore non identificato</persName>
-                        <!--Autori non identificati: 
-                        Bio et Iosapho;
-                        Maurizio bibliotecario lateranense;
-                        Niceta;
-                        Nysia;
-                        Ephaprodito
-                        -->    
-                    </person>
-                    <person xml:id="app" sameAs="http://viaf.org/viaf/108993357">
-                        <persName>Appiano di Alessandria</persName>
-                    </person>
-                    <person xml:id="ant_lib" sameAs="http://viaf.org/viaf/100898908">
+                <!--A-->
+                    <person xml:id="ant_lib" sameAs="https://www.wikidata.org/wiki/Q443765">
                         <persName>Antonino Liberale</persName>
                     </person>
-                    <person xml:id="pind" sameAs="http://viaf.org/viaf/100181310">
-                        <persName>Pindaro</persName>
-                    </person>
-                    <person xml:id="sol">
-                        <persName>Solone</persName>
-                    </person>
-                    <person xml:id="pl">
-                        <persName>Platone</persName>
-                    </person>
-                    <person xml:id="">
-                        <persName>Eratostene di Cirene</persName>
-                    </person>
-                    <person xml:id="">
-                        <persName>Ecateo di Mileto</persName>
-                    </person>
-                    <person xml:id="">
-                        <persName>Timostene</persName>
-                    </person>
-                    <person xml:id="">
-                        <persName>Valerio Anziate</persName>
-                    </person>
-                    <person xml:id="">
-                        <persName>Antioco</persName>
-                    </person>
-                    <person xml:id="">
-                        <persName>Artemidoro</persName>
-                    </person>
-                    <person xml:id="">
-                        <persName>Cratistene</persName>
-                    </person>
-                    <person xml:id="">
-                        <persName>Megastene</persName>
-                    </person>
-                    <person xml:id="">
-                        <persName>Luciano di Samosata</persName>
-                    </person>
-                    <person xml:id="" sameAs="http://viaf.org/viaf/66476694">
+                    <person xml:id="alf_x" sameAs="https://www.wikidata.org/wiki/Q47595"> <!-- controllo abbreviazione -->
                         <persName>Alfonso X di Castiglia</persName>
                     </person>
-                    <person xml:id="sid_apoll" sameAs="http://viaf.org/viaf/89203537">
-                        <persName>Gaio Sollio Sidonio Apollinare</persName>
+                    <person xml:id="app" sameAs="https://www.wikidata.org/wiki/Q190368">
+                        <persName>Appiano di Alessandria</persName>
                     </person>
-                    <person xml:id="" sameAs="http://viaf.org/viaf/262974255">
+                    <person xml:id="ap_rhod" sameAs="https://www.wikidata.org/wiki/Q192638">
                         <persName>Apollonio Rodio</persName>
                     </person>
-                    <person xml:id="horap" sameAs="http://viaf.org/viaf/250688796"> <!-- controllo abbreviazione -->
-                        <persName>Orapollo</persName>
-                    </person>
-                    <person xml:id="arist" sameAs="http://viaf.org/viaf/7524651">
+                    <person xml:id="arist" sameAs="https://www.wikidata.org/wiki/Q868">
                         <persName>Aristotele</persName>
                     </person>
-                    <person xml:id="beda" sameAs="http://viaf.org/viaf/61539765"> <!-- abbrev ? -->
+                    <!--B-->
+                    <person xml:id="beda" sameAs="https://www.wikidata.org/wiki/Q154938"> <!-- controllo abbreviazione -->
                         <persName>Beda il Venerabile</persName>
                     </person>
-                    <person sameAs="http://viaf.org/viaf/55144814582521288146"> <!-- ? p.21 -->
+                    <person xml:id="beros" sameAs="https://www.wikidata.org/wiki/Q312425"> <!-- controllo abbreviazione -->
                         <persName>Beroso</persName>
                     </person>
-                    <person xml:id="ptol">
+                    <!--C-->
+                    <person xml:id="ptol" sameAs="https://www.wikidata.org/wiki/Q34943">
                         <persName>Claudio Ptolomeo</persName>
                     </person>
-                    <person xml:id="cato">
-                        <persName>Marco Porcio Catone</persName>
-                    </person>
-                    <person xml:id="cic" sameAs="http://viaf.org/viaf/78769600">
-                        <persName>Marco Tullio Cicerone</persName>
-                    </person>
-                    <person xml:id="" sameAs="http://viaf.org/viaf/29918664"> <!-- Scepsio ? -->
-                        <persName>Demetro di Scepsi</persName>
-                    </person>
-                    <person>
-                        <persName>Metrodoro di Scepsi</persName>
-                    </person>
-                    <person xml:id="diod" sameAs="http://viaf.org/viaf/56608763">
+                    <!--D-->
+                    <person xml:id="diod" sameAs="https://www.wikidata.org/wiki/Q171241">
                         <persName>Diodoro Siculo</persName>
                     </person>
-                    <person xml:id="dion_hal" sameAs="http://viaf.org/viaf/100218889">
+                    <person xml:id="dion_hal" sameAs="https://www.wikidata.org/wiki/Q26204">
                         <persName>Dionigi di Alicarnasso</persName>
                     </person>
-                    <person xml:id="dionys_per" sameAs="http://viaf.org/viaf/100902699">
+                    <person xml:id="dionys_per" sameAs="https://www.wikidata.org/wiki/Q1226993">
                         <persName>Dionisio il Periegeta</persName>
                     </person>
-                    <person xml:id="" sameAs="http://viaf.org/viaf/288244994">
+                    <!--E-->
+                    <person xml:id="ephor" sameAs="https://www.wikidata.org/wiki/Q313791"> <!-- controllo abbreviazione -->
                         <persName>Eforo di Cuma</persName>
                     </person>
-                    <person xml:id="" sameAs="http://viaf.org/viaf/268711738">
+                    <person xml:id="hegesipp" sameAs="https://www.wikidata.org/wiki/Q503230"> <!-- controllo abbreviazione -->
                         <persName>Egesippo</persName>
                     </person>
-                    <person xml:id="euseb" sameAs="http://viaf.org/viaf/4929593">
+                    <person xml:id="euseb" sameAs="https://www.wikidata.org/wiki/Q142999">
                         <persName>Eusebio di Cesarea</persName>
                     </person>
-                    <person xml:id="" sameAs="http://viaf.org/viaf/96238619">
-                        <persName>Giacomo Mazzocchi</persName>
-                    </person>
-                    <person xml:id="fleg" sameAs="http://viaf.org/viaf/2633773"> <!-- controllo abbreviazione -->
-                        <persName>Flegonte di Tralles</persName>
-                    </person>
-                    <person xml:id="erod" sameAs="http://viaf.org/viaf/100225976">
+                    <person xml:id="erod" sameAs="https://www.wikidata.org/wiki/Q26825">
                         <persName>Erodoto</persName>
                     </person>
-                    <person xml:id="" sameAs="http://viaf.org/viaf/40172901">
+                    <person xml:id="hermipp" sameAs="https://www.wikidata.org/wiki/Q933860"> <!-- controllo abbreviazione -->
                         <persName>Ermippo di Smirne</persName>
                     </person>
-                    <person xml:id="mart" sameAs="http://viaf.org/viaf/8099277">
-                        <persName>Marco Valerio Marziale</persName>
+                    <!--F-->
+                    <person xml:id="phleg" sameAs="https://www.wikidata.org/wiki/Q138531"> <!-- controllo abbreviazione -->
+                        <persName>Flegonte di Tralles</persName>
                     </person>
-                    <person xml:id="luc" sameAs="http://viaf.org/viaf/100902938">
-                        <persName>Lucano</persName>
-                    </person>
-                    <person xml:id="hom" sameAs="http://viaf.org/viaf/224924963">
-                        <persName>Omero</persName>
-                    </person>
-                    <person xml:id="ov" sameAs="http://viaf.org/viaf/88342447">
-                        <persName>Ovidio</persName>
-                    </person>
-                    <person xml:id="paul" sameAs="http://viaf.org/viaf/40174477">
-                        <persName>Paolo Diacono</persName>
-                    </person>
-                    <person xml:id="oros" sameAs="http://viaf.org/viaf/2479624">
-                        <persName>Paolo Orosio</persName>
-                    </person>
-                    <person xml:id="plin" sameAs="http://viaf.org/viaf/100219162">
-                        <persName>Plinio il Vecchio</persName>
-                    </person>
-                    <person xml:id="plin_jun">
-                        <persName>Plinio il Giovane</persName>
-                    </person>
-                    <person xml:id="paus" sameAs="http://viaf.org/viaf/223503851">
-                        <author>Pausania</author>
-                    </person>
-                    <person xml:id="plut" sameAs="http://viaf.org/viaf/268955446">
-                        <persName>Plutarco</persName>
-                    </person>
-                    <person xml:id="" sameAs="http://viaf.org/viaf/65334984">
-                        <persName>Riccobaldo da Ferrara</persName>
-                    </person>
-                    <person xml:id="ruf" sameAs="http://viaf.org/viaf/77679446"> <!-- controllo abbreviazione -->
-                        <persName>Rufino Tirannio</persName>
-                    </person>
-                    <person xml:id="sil" sameAs="http://viaf.org/viaf/27071645">
-                        <persName>Silio Italico</persName>
-                    </person>
-                    <person xml:id="steph_byz" sameAs="http://viaf.org/viaf/1679057">
-                        <persName>Stefano di Bisanzio</persName>
-                    </person>
-                    <person xml:id="strab" sameAs="http://viaf.org/viaf/100219883"> <!-- controllo abbreviazione -->
-                        <persName>Strabone</persName>
-                    </person>
-                    <person xml:id="livy" sameAs="http://viaf.org/viaf/99942145">
-                        <persName>Tito Livio</persName>
-                    </person>
-                    <person xml:id="vitr" sameAs="Permalink: http://viaf.org/viaf/77586244">
-                        <persName>Vitruvio</persName>
-                    </person>
-                    <person xml:id="varro" sameAs="http://viaf.org/viaf/100219311">
-                        <persName>Marco Terenzio Varrone</persName>
-                    </person>
-                    <person xml:id="solin" sameAs="http://viaf.org/viaf/51672454">
+                    <!--G-->
+                    <person xml:id="solin" sameAs="https://www.wikidata.org/wiki/Q520487">
                         <persName>Gaio Giulio Solino</persName>
                     </person>
-                    <person xml:id="verg" sameAs="http://viaf.org/viaf/8194433">
-                        <persName>Publio Virgilio Marone</persName>
+                    <person xml:id="sid_apoll" sameAs="https://www.wikidata.org/wiki/Q302936">
+                        <persName>Gaio Sollio Sidonio Apollinare</persName>
                     </person>
-                    <person xml:id="vib_seq" sameAs="http://viaf.org/viaf/52128315">
-                        <persName>Vibio Sequestre</persName>
+                    <!--L-->
+                    <person xml:id="lucan" sameAs="https://www.wikidata.org/wiki/Q188646">
+                        <persName>Lucano</persName>
                     </person>
-                    <person>
-                        <persName>Timostene</persName>
+                    <!--M-->
+                    <person xml:id="vitr" sameAs="https://www.wikidata.org/wiki/Q47163">
+                        <persName>Marco Vitruvio Pollione</persName>
                     </person>
-                    <person>
-                        <persName>Trogo Pompeo</persName>
+                    <person xml:id="cato" sameAs="https://www.wikidata.org/wiki/Q180081">
+                        <persName>Marco Porcio Catone</persName>
                     </person>
-                    <person>
+                    <person xml:id="cic" sameAs="https://www.wikidata.org/wiki/Q1541">
+                        <persName>Marco Tullio Cicerone</persName>
+                    </person>
+                    <person xml:id="metrod_sceps" sameAs="https://www.wikidata.org/wiki/Q3333843"> <!--scepsio?--> <!-- controllo abbreviazione -->
+                        <persName>Metrodoro di Scepsi</persName>
+                    </person>
+                    <person xml:id="mart" sameAs="https://www.wikidata.org/wiki/Q2098">
+                        <persName>Marco Valerio Marziale</persName>
+                    </person>
+                    <person xml:id="varro" sameAs="https://www.wikidata.org/wiki/Q206119">
+                        <persName>Marco Terenzio Varrone</persName>
+                    </person>
+                    <person xml:id="verr_flac" sameAs="https://www.wikidata.org/wiki/Q454995"> <!-- controllo abbreviazione -->
                         <persName>Marco Verrio Flacco</persName>
                     </person>
-                    <person xml:id="">
+                    <person xml:id="epaph" sameAs="https://www.wikidata.org/wiki/Q6758334"> <!-- controllo abbreviazione -->
+                        <persName>Marco Mezio Epafrodito</persName>
+                    </person>
+                    <!--O-->
+                    <person xml:id="horap" sameAs="https://www.wikidata.org/wiki/Q364379"> <!-- controllo abbreviazione -->
+                        <persName>Orapollo</persName>
+                    </person>
+                    <person xml:id="hom" sameAs="https://www.wikidata.org/wiki/Q6691">
+                        <persName>Omero</persName>
+                    </person>
+                    <person xml:id="ov" sameAs="https://www.wikidata.org/wiki/Q7198">
+                        <persName>Ovidio</persName>
+                    </person>
+                    <!--P-->
+                    <person xml:id="pind" sameAs="https://www.wikidata.org/wiki/Q134929">
+                        <persName>Pindaro</persName>
+                    </person>
+                    <person xml:id="paul" sameAs="https://www.wikidata.org/wiki/Q160424">
+                        <persName>Paolo Diacono</persName>
+                    </person>
+                    <person xml:id="oros" sameAs="https://www.wikidata.org/wiki/Q311456">
+                        <persName>Paolo Orosio</persName>
+                    </person>
+                    <person xml:id="plin" sameAs="https://www.wikidata.org/wiki/Q82778">
+                        <persName>Plinio il Vecchio</persName>
+                    </person>
+                    <person xml:id="plin_jun" sameAs="https://www.wikidata.org/wiki/Q168707">
+                        <persName>Plinio il Giovane</persName>
+                    </person>
+                    <person xml:id="paus" sameAs="https://www.wikidata.org/wiki/Q192931">
+                        <author>Pausania</author>
+                    </person>
+                    <person xml:id="plut" sameAs="https://www.wikidata.org/wiki/Q41523">
+                        <persName>Plutarco</persName>
+                    </person>
+                    <person xml:id="verg" sameAs="https://www.wikidata.org/wiki/Q1398">
+                        <persName>Publio Virgilio Marone</persName>
+                    </person>
+                    <person xml:id="trog" sameAs="https://www.wikidata.org/wiki/Q316119"> <!-- controllo abbreviazione -->
+                        <persName>Pompeo Trogo</persName>
+                    </person>
+                    <!--Q-->
+                    <!--R-->
+                    <person xml:id="ricc_ferrar" sameAs="https://www.wikidata.org/wiki/Q3934689"> <!-- controllo abbreviazione -->
+                        <persName>Riccobaldo da Ferrara</persName>
+                    </person>
+                    <person xml:id="rufin" sameAs="https://www.wikidata.org/wiki/Q365835"> <!-- controllo abbreviazione -->
+                        <persName>Rufino Tirannio</persName>
+                    </person>
+                    <!--S-->
+                    <person xml:id="sil" sameAs="https://www.wikidata.org/wiki/Q316123">
+                        <persName>Silio Italico</persName>
+                    </person>
+                    <person xml:id="steph_byz" sameAs="https://www.wikidata.org/wiki/Q380881">
+                        <persName>Stefano di Bisanzio</persName>
+                    </person>
+                    <person xml:id="strab" sameAs="https://www.wikidata.org/wiki/Q45936"> <!-- controllo abbreviazione -->
+                        <persName>Strabone</persName>
+                    </person>
+                    <person xml:id="prop" sameAs="https://www.wikidata.org/wiki/Q8827">
                         <persName>Sesto Aurelio Properzio</persName>
+                    </person>
+                    <!--T-->
+                    <person xml:id="livy" sameAs="https://www.wikidata.org/wiki/Q2039">
+                        <persName>Tito Livio</persName>
+                    </person>
+                    <person xml:id="timosth" sameAs="https://www.wikidata.org/wiki/Q7807000"> <!-- controllo abbreviazione -->
+                        <persName>Timostene</persName>
+                    </person>
+                    <!--V-->
+                    <person xml:id="vib_seq" sameAs="https://www.wikidata.org/wiki/Q431367">
+                        <persName>Vibio Sequestre</persName>
                     </person>
                 </listPerson>
                 <listPerson type="modern_author">
-                    <person xml:id="jacopo-mazzocchi">
-                        <persName>Jacopo Mazzocchi</persName>
+                    <person xml:id="giacomo-mazzocchi" sameAs="https://www.wikidata.org/wiki/Q5557901">
+                        <persName>Giacomo Mazzocchi</persName>
                     </person>
-                    <person xml:id="agostino-maffei" sameAs="http://viaf.org/viaf/69997755">
+                    <person xml:id="agostino-maffei" sameAs="https://www.wikidata.org/wiki/Q110218440">
                         <persName>Agostino Maffei</persName>
                     </person>
-                    <person xml:id="onofrio-panvinio">
+                    <person xml:id="onofrio-panvinio" sameAS="https://www.wikidata.org/wiki/Q1771889">
                         <persName>Onofrio Panvinio</persName>
                     </person>
-                    <person xml:id="pico-della-mirandola" sameAs="http://viaf.org/viaf/34491108"> <!-- abbrev ? -->
+                    <person xml:id="pico-della-mirandola" sameAs="https://www.wikidata.org/wiki/Q182128">
                         <persName>Giovanni Pico della Mirandola</persName>
                     </person>
-                    <person xml:id="lucido-cattanei" sameAs="http://viaf.org/viaf/141145542637396641659"> <!-- abbrev ? -->
+                    <person xml:id="lucido-cattanei" sameAs="https://www.wikidata.org/wiki/Q132947427">
                         <persName>Giovanni Lucido Cattanei</persName>
                     </person>
-                    <person xml:id="biondo-flavio">
+                    <person xml:id="biondo-flavio" sameAs="https://www.wikidata.org/wiki/Q434834">
                         <persName>Biondo Flavio</persName>
                     </person>
-                    <person xml:id="francesco-petrarca">
+                    <person xml:id="francesco-petrarca" sameAs="https://www.wikidata.org/wiki/Q1401">
                         <persName>Francesco Petrarca</persName>
                     </person>
                 </listPerson>
-                
                 <listBibl>
+                    <bibl xml:id="epaph_">
+                        <author ref="#epaph"/>
+                    </bibl>
                     <bibl xml:id="sid_apoll_epist_I">
                         <author ref="#sid_apoll"/>
                         <title xml:id="epist">Epistulae</title>
@@ -252,7 +224,7 @@
                         <citedRange unit="verso">61</citedRange>
                     </bibl>
                     <bibl xml:id="mazzocchi_eaur"> <!-- abbrev ? -->
-                        <author ref="#jacopo-mazzocchi"/>
+                        <author ref="#giacomo-mazzocchi"/>
                         <title xml:id="eaur">Epigrammata Antiquae Urbis Romae</title>
                     </bibl>
                     <bibl xml:id="euseb_chron">
@@ -291,64 +263,64 @@
                         <author ref="#mart"/>
                         <title xml:id="ep">Epigrammata</title> <!-- dato da me -->
                         <biblScope unit="book">3</biblScope>
-                        <citedRange unit="distico" sameAs="https://www.mqdq.it/texts/MART|ep03|093">93</citedRange>
+                        <citedRange unit="distico">93</citedRange>
                     </bibl>
                     <bibl xml:id="mart_ep_3_56_57">
                         <author ref="#mart"/>
                         <title ref="#ep"/>
                         <biblScope unit="book">3</biblScope>
-                        <citedRange unit="distico" sameAs="https://www.mqdq.it/texts/MART|ep03|056">56-57</citedRange>
+                        <citedRange unit="distico">56-57</citedRange>
                     </bibl>
                     <bibl xml:id="mart_ep_13_21">
                         <author ref="#mart"/>
                         <title ref="#ep"/>
                         <biblScope unit="book">13</biblScope>
-                        <citedRange unit="distico" sameAs="https://www.mqdq.it/texts/MART|ep13|021">21</citedRange>
+                        <citedRange unit="distico">21</citedRange>
                     </bibl>
                     <bibl xml:id="ov_met_3_405_417">
                         <author ref="#ov"/>
-                        <title xml:id="met" sameAs="http://viaf.org/viaf/3433152140031011100007">Le Metamorfosi</title>
+                        <title xml:id="met" sameAs="https://www.wikidata.org/wiki/Q184742">Le Metamorfosi</title>
                         <biblScope unit="book">3</biblScope>
                         <citedRange>405-417</citedRange>
                     </bibl>
-                    <bibl xml:id="pli_hn_3_XIX_XX">
-                        <author ref="#pli"/>
-                        <title xml:id="hn" sameAs="http://viaf.org/viaf/178224328">Naturalis Historia</title>
+                    <bibl xml:id="plin_hn_3_XIX_XX">
+                        <author ref="#plin"/>
+                        <title xml:id="hn" sameAs="https://www.wikidata.org/wiki/Q442">Naturalis Historia</title>
                         <biblScope unit="book">3</biblScope>
                         <citedRange unit="capo">XIX-XX</citedRange>
                         <citedRange>XXII</citedRange>
                      </bibl>  
-                    <bibl xml:id="pli_hn_3_XXII">
-                        <author ref="#pli"/>
+                    <bibl xml:id="plin_hn_3_XXII">
+                        <author ref="#plin"/>
                         <title ref="#hn"/>
                         <biblScope unit="book">3</biblScope>
                         <citedRange>XXII</citedRange>
                     </bibl>  
-                    <bibl xml:id="pli_hn_3_XV">
-                        <author ref="#pli"/>
+                    <bibl xml:id="plin_hn_3_XV">
+                        <author ref="#plin"/>
                         <title ref="#hn"/>
                         <biblScope unit="book">3</biblScope>
                         <citedRange>XV</citedRange>
                     </bibl> 
-                    <bibl xml:id="pli_hn_3_XII">
-                        <author ref="#pli"/>
+                    <bibl xml:id="plin_hn_3_XII">
+                        <author ref="#plin"/>
                         <title ref="#hn"/>
                         <biblScope unit="book">3</biblScope>
                         <citedRange>XII</citedRange>
                     </bibl>  
-                    <bibl xml:id="pli_hn_4_XVII">
-                        <author ref="#pli"/>
+                    <bibl xml:id="plin_hn_4_XVII">
+                        <author ref="#plin"/>
                         <title ref="#hn"/>
                         <biblScope unit="book">4</biblScope>
                         <citedRange>XVII</citedRange>
                     </bibl> 
                     <bibl xml:id="steph_byz_">
                         <author ref="#steph_byz"/>
-                        <title sameAs="http://viaf.org/viaf/1700150264369205860007">Ethnica</title>
+                        <title sameAs="https://www.wikidata.org/wiki/Q28042380">Ethnica</title>
                     </bibl>
-                    <bibl xml:id="strab_geo"> <!-- geo aggiunto da me -->
+                    <bibl xml:id="strab_geo">
                         <author ref="#strab"/>
-                        <title xml:id="geo" sameAs="http://viaf.org/viaf/255656584">Geografia</title>
+                        <title xml:id="geo" sameAs="https://www.wikidata.org/wiki/Q690653">Geografia</title>
                     </bibl>
                     <bibl xml:id="strab_geo_5">
                         <author ref="#strab"/>
@@ -360,7 +332,7 @@
                     </bibl>
                     <bibl xml:id="verg_g_2">
                         <author ref="#verg"/>
-                        <title xml:id="g" sameAs="http://viaf.org/viaf/294478900">Georgica</title>
+                        <title xml:id="g" sameAs="https://www.wikidata.org/wiki/Q674439">Georgica</title>
                         <biblScope unit="book">2</biblScope>
                     </bibl>
                     <bibl xml:id="verg_g_2_95_96">

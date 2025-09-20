@@ -1,40 +1,42 @@
 <?teipublisher template="liditemplate.html" odd="liditest.odd" view="page"?><TEI xmlns="http://www.tei-c.org/ns/1.0"> 
-   <teiHeader xml:lang="en">
+   <teiHeader xml:lang="it">
       <fileDesc>
          <titleStmt>
             <title>Libro XVII dell'antichità di Pirro Ligorio(15): Digital Edition</title>
             <author>Pirro Ligorio</author>
-            <!--Name of the main person responsible for the digital edition-->
+            <!--Nome della persona responsabile dell'edizione digitale-->
             <principal>Giorgia Agostini</principal>
-            <!--Insert as many <sponsor> or <funder> as there are in the project-->
+            <!--Inserire tanti <sponsor> o <funder> quanti ce ne sono progetto-->
             <sponsor>Università di Pisa</sponsor>
             <sponsor>LIMES - Laboratorio di metodologie informatiche per la storia dell'arte</sponsor>
             <sponsor>Università di Firenze</sponsor>
             <sponsor>Bibliotheca Hertziana</sponsor>
             <funder>Università di Firenze</funder>
             <funder>Regione Toscana</funder>
-            <!--Insert as many <respStmt> as there are curators-->
+            <!--Inserire tanti <respStmt> a seconda di quanti sono i curatori-->
             <respStmt>
                <name>Giorgia Agostini</name>
-               <!--Insert as many <resp> as there are types of responsabilities assumed by the curator: segmentation, trascription, revision, encoding_tk, encoding_xml, postprocessing, publication -->
-               <resp>segmentation</resp>
-               <resp>transcription</resp>
-               <resp>revision</resp>
-               <resp>encoding_tk</resp>
-               <resp>encoding_xml</resp>
-               <resp>postprocessing</resp>
+               <!--Inserire tanti <resp> a seconda delle responsabilità assunte dal curatore: segmentazione, trascrizione, revisione, codifica_tk, codifica_xml, postproduzione, pubblicazione -->
+               <resp>segmentazione</resp>
+               <resp>transcrizione</resp>
+               <resp>revisione</resp>
+               <resp>codifica_tk</resp>
+               <resp>codifica_xml</resp>
+               <resp>postproduzione</resp>
+               <resp>pubblicazione</resp>
             </respStmt>
          </titleStmt>
          <editionStmt>
-           <ab>Prototype version Lidi 1.0</ab>
+           <ab>Prototipo versione Lidi 1.0</ab>
          </editionStmt>
          <publicationStmt>
-           <publisher><!--Provides the name of the organization responsible for the publication--></publisher>
-            <date><!--Date of publication--></date>
+           <publisher><!--Fornire il nome dell'istituto responsabile per la pubblicazione--></publisher>
+            <date>08.08.2025</date>
             <availability>
             <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence>
             </availability>
-            <idno type="DOI"><!--Insert DOI--></idno>
+            <!--Inserire DOI-->
+            <idno type="DOI"/>
          </publicationStmt>
          <seriesStmt>
            <title>Enciclopedia delle Antichità</title>
@@ -43,9 +45,9 @@
             <biblScope unit="page">1-48</biblScope>
          </seriesStmt>
          <notesStmt>
-           <!--Insert as many <note> as needed-->
+           <!--Inserire tanti <note> quanti necessari-->
             <note>
-                    <ab>This file does not contain all the volume but a sample of pages (foll.1r-24r) for the purpose of the prototype.</ab>
+                    <ab>Questo documento non contiene tutto il volume ma un campione di pagine (foll.1r-24r) ai fini del prototipo.</ab>
                 </note>
          </notesStmt>
          <sourceDesc>
@@ -69,22 +71,30 @@
       </fileDesc>
      <encodingDesc>
         <projectDesc>
-                <ab>This edition was realised within the framework of the PhD project LiDi 1.0. The project aims to make available the Ligorian texts on the web through the creation of a platform that allows the scans of the Ligorian codices to be associated with their transcriptions, thus creating a digital scientific edition that can offer multiple reading and contextualisation possibilities. In particular, LIDI 1.0 presents itself as a pilot project, aimed at identifying and implementing the conceptual scheme of the platform, and experimenting with methodological solutions for all the project phases.</ab>
+                <ab>Questo prototipo di edizione è stato realizzato nell'ambito del progetto di dottorato LiDi 1.0. Il progetto mira a rendere disponibili i testi ligoriani sul web attraverso la creazione di una piattaforma che permetta di associare alle scansioni dei codici ligoriani le loro trascrizioni, creando così un'edizione scientifica digitale in grado di offrire molteplici possibilità di lettura e contestualizzazione. In particolare, LIDI 1.0 si presenta come un progetto pilota, volto a identificare e implementare lo schema concettuale della piattaforma e a sperimentare soluzioni metodologiche per tutte le fasi del progetto.</ab>
             </projectDesc>
         <editorialDecl>
-                <ab>For the editorial principles visit: <ref target="https://lidiws-limes.cfs.unipi.it/principi-editoriali/"/>
+                <ab>Per i principi eidtoriali visita: <ref target="https://lidiws-limes.cfs.unipi.it/principi-editoriali/"/>
                 </ab>
-            </editorialDecl>
+        </editorialDecl>
+        <classDecl>
+         <taxonomy xml:id="iconclass">
+            <bibl>
+               <title>ICONCLASS</title>
+               <ref target="http://iconclass.org/">http://iconclass.org/</ref>
+            </bibl>
+         </taxonomy>
+        </classDecl>
      </encodingDesc>
      <profileDesc>
         <langUsage>
-           <language ident="it">Italian</language>
-           <language ident="la">Latin</language>
-           <language ident="gr">Greek</language>
+           <language ident="it">Italiano</language>
+           <language ident="la">Latino</language>
+           <language ident="gr">Greco</language>
         </langUsage>
      </profileDesc>
-     <revisionDesc><!--Insert a <change>for each type or group of changes made to the document after its publication-->
-        <change><!--Enter a description of the changes made specifying @when and @who--></change>
+     <revisionDesc><!--Inserire un <change> per ogni tipo o gruppo di cambiamenti fatti al documento dopo l'esportazione da Transkribus-->
+        <change><!--Inserire una descrizione dei cambiamenti fatti specificando @when e @who--></change>
      </revisionDesc>
    </teiHeader>
    <facsimile>
@@ -3281,7 +3291,7 @@
                     <lb facs="#facs_2_line_1641227171214_1141" n="N001"/>1</fw>
          </div>
       
-         <div>
+         <div type="main" xml:id="r2_0">
            <head facs="#facs_2_TextRegion_1658916806474_4450">
                     <lb facs="#facs_2_r1l2" n="N001"/>LIBRO XVII DELL' ANTICHITÀ DI PYRRHO LIGORIO, PATRITIO NEAPOLITANO ET
                     <lb facs="#facs_2_r1l3" n="N002"/>CITTADINO ROMANO, NEL QUALE SI CONTIENE, SECONDO L'ORDINE DATO PER
@@ -3315,7 +3325,7 @@
             </ab>
          </div>
       
-         <div xml:id="p2_1">
+         <div type="entry" xml:id="r2_1">
            <head facs="#facs_2_TextRegion_1691589433236_510">
                     <lb facs="#facs_2_line_1691589433340_512" n="N001"/>RABAEI,</head>
                 <ab facs="#facs_2_TextRegion_1691589433235_509">
@@ -3337,7 +3347,7 @@
                     <lb facs="#facs_3_line_1671011205503_96" n="N002"/>della medaglia et sotto al <rs type="all_god">Iove</rs> è scritto et attorno: ΡΑΒΑΙΩΝ ΙΚΕΤΗΣΙΟΣ ΖΕΥΣ</seg>.</ab>
          </div>
       
-         <div xml:id="p3_1">
+         <div type="entry" xml:id="r3_1">
            <head facs="#facs_3_TextRegion_1692631146130_195">
                     <lb facs="#facs_3_line_1692631146212_198" n="N001"/>RABAEI,</head>
                 <ab facs="#facs_3_TextRegion_1692631146129_194">
@@ -3348,7 +3358,7 @@
             </ab>
          </div>
       
-         <div xml:id="p3_2">
+         <div type="entry" xml:id="r3_2">
            <head facs="#facs_3_TextRegion_1692631152028_202">
                     <lb facs="#facs_3_line_1692631152112_205" n="N001"/>
                     <placeName ref="#arrabo">RAB</placeName>,</head>
@@ -3357,7 +3367,7 @@
             </ab>
          </div>
       
-         <div xml:id="p3_3">
+         <div type="entry" xml:id="r3_3">
            <head facs="#facs_3_TextRegion_1692631159613_209">
                     <lb facs="#facs_3_line_1692631159695_212" n="N001"/>
                     <placeName ref="#raba">RABA</placeName>,</head>
@@ -3370,7 +3380,7 @@
             </ab>
          </div>
       
-         <div xml:id="p3_4">
+         <div type="entry" xml:id="r3_4">
            <head facs="#facs_3_TextRegion_1692631165545_216">
                     <lb facs="#facs_3_line_1692631165628_218" n="N001"/>
                     <placeName ref="#rabathmoma">RABATHMOMA</placeName>,</head>
@@ -3381,7 +3391,7 @@
             </ab>
          </div>
       
-         <div xml:id="p3_5">
+         <div type="entry" xml:id="r3_5">
            <head facs="#facs_3_TextRegion_1692631172645_223">
                     <lb facs="#facs_3_line_1692631172733_226" n="N001"/>
                     <placeName ref="#amman">RABBATH</placeName>,</head>
@@ -3389,11 +3399,13 @@
                     <lb facs="#facs_3_line_1692631172732_225" n="N001"/>o <placeName ref="#amman">Rabbate</placeName>, è citta magnifica et celebre metropoli della <placeName ref="#siria">Syria</placeName> in <placeName ref="#asia">Asia</placeName> detta dalli figliuoli di Ammone, dal nome
                     <lb facs="#facs_3_r1l16" n="N002"/>del primo genito, la quale ultimamente fu detta <placeName ref="#amman">Philadelphia</placeName> da Ptolemaeo Philadelpho et fu appellata pria <placeName ref="#amman">Metropolis</placeName>
                     <lb facs="#facs_3_r1l17" n="N003"/>
-                    <placeName ref="#amman">filiorum Ammon</placeName> come dice <unclear>Bio</unclear> et <bibl ref="#unknowna">Iosapho</bibl> et fu ornata di belli edificij di templi et di basilica regia.
+                    <placeName ref="#amman">filiorum Ammon</placeName> come dice <bibl>
+                        <unclear>Bio</unclear>
+                    </bibl> et <bibl>Iosapho</bibl> et fu ornata di belli edificij di templi et di basilica regia.
             </ab>
          </div>
       
-         <div xml:id="p3_6">
+         <div type="entry" xml:id="r3_6">
            <head facs="#facs_3_TextRegion_1692631179729_230">
                     <lb facs="#facs_3_line_1692631179820_233" n="N001"/>
                     <placeName ref="#amman">RABBATAMMANA</placeName>,</head>
@@ -3405,7 +3417,7 @@
             </ab>
          </div>
       
-         <div xml:id="p3_7">
+         <div type="entry" xml:id="r3_7">
            <head facs="#facs_3_TextRegion_1692631997377_35">
                     <lb facs="#facs_3_line_1692631997481_37" n="N001"/>
                     <placeName ref="#ravenna">RABENNA</placeName>,</head>
@@ -3415,7 +3427,7 @@
                     <lb facs="#facs_3_r1l24" n="N003"/>
                     <placeName>
                         <unclear>Primara</unclear>
-                    </placeName>, sì come havemo detto nella voce <placeName ref="#ravenna">Ravenna<ptr target="p20_1"/>
+                    </placeName>, sì come havemo detto nella voce <placeName ref="#ravenna">Ravenna<ptr target="r20_1"/>
                     </placeName> per la V più oltre copiosamente, la quale era sul
                     <lb facs="#facs_3_r1l25" n="N004"/>mare et hora è a dentro terra et fu discosto dalla suddetta <placeName>ostia padana</placeName> da diecitto miglia et si diceva <placeName ref="#ravenna">Berytia</placeName>
                     <lb facs="#facs_3_r1l26" n="N005"/>
@@ -3427,7 +3439,7 @@
                     <lb facs="#facs_4_line_1641287717097_1504" n="N002"/>5</fw>
          </div>
       
-         <div xml:id="p4_1">
+         <div type="entry" xml:id="r4_1">
            <head facs="#facs_4_TextRegion_1692631107975_171">
                     <lb facs="#facs_4_line_1692631108047_174" n="N001"/>
                     <placeName>RABICHA</placeName>,</head>
@@ -3447,7 +3459,7 @@
             </ab>
          </div>
       
-         <div xml:id="p4_2">
+         <div type="entry" xml:id="r4_2">
            <head facs="#facs_4_TextRegion_1692631116475_178">
                     <lb facs="#facs_4_line_1692631116545_181" n="N001"/>
                     <seg subtype="monument" type="object" source="https://database.census.de/#/detail/12019719">RABILIANA</seg>,</head>
@@ -3466,7 +3478,7 @@
                     <lb facs="#facs_6_line_1641288879566_1563" n="N002"/>3</fw>
          </div>
       
-         <div xml:id="p6_1">
+         <div type="entry" xml:id="r6_1">
            <head facs="#facs_6_TextRegion_1692631216836_249">
                     <lb facs="#facs_6_line_1692631216903_252" n="N001"/>RACALINI,</head>
                 <ab facs="#facs_6_TextRegion_1692631216836_248">
@@ -3474,7 +3486,7 @@
             </ab>
          </div>
       
-         <div xml:id="p6_2">
+         <div type="entry" xml:id="r6_2">
            <head facs="#facs_6_TextRegion_1692631221848_256">
                     <lb facs="#facs_6_line_1692631221926_259" n="N001"/>
                     <placeName>RACATE</placeName>,</head>
@@ -3484,30 +3496,30 @@
             </ab>
          </div>
       
-         <div xml:id="p6_3">
+         <div type="entry" xml:id="r6_3">
            <head facs="#facs_6_TextRegion_1692631229233_263">
                     <lb facs="#facs_6_line_1692631229300_265" n="N001"/>
                     <placeName>RACELO</placeName>,</head>
                 <ab facs="#facs_6_TextRegion_1692631229233_262">
                     <lb facs="#facs_6_line_1692631229300_266" n="N001"/>
                     <placeName>RACELUS</placeName>, o pure <placeName>ΡΑΚΗΛΟΣ</placeName>, è città di <placeName>Macedonia</placeName>, la quale fu presa per forza da Leviso consolo
-                    <lb facs="#facs_6_r1l4" n="N002"/>romano. Da qui si dice <placeName>Racelius</placeName> et <placeName>Racelio</placeName>, alla greca <placeName>ΡΑΚΗΛΙΟΣ</placeName>, et <seg subtype="coin" type="object">nella medaglia di Anto<lb facs="#facs_6_r1l5" n="N003" break="no"/>nino Pio nel numero del più si trova ΡΑΚΗΛΙΑΝΩΝ</seg>. Fanne menzione di essa città <bibl ref="#steph_byz">Stephano</bibl>,
-                    <lb facs="#facs_6_line_1681751730823_436" n="N004"/>alcuni la scrivono <placeName>Rhacelo</placeName> per la spiratione come è detto più oltre<ptr target="#p56"/>.
+                    <lb facs="#facs_6_r1l4" n="N002"/>romano. Da qui si dice <placeName>Racelius</placeName> et <placeName>Racelio</placeName>, alla greca <placeName>ΡΑΚΗΛΙΟΣ</placeName>, et <seg subtype="coin" type="object" source="https://database.census.de/#/detail/12019106">nella medaglia di Anto<lb facs="#facs_6_r1l5" n="N003" break="no"/>nino Pio nel numero del più si trova ΡΑΚΗΛΙΑΝΩΝ</seg>. Fanne menzione di essa città <bibl ref="#steph_byz">Stephano</bibl>,
+                    <lb facs="#facs_6_line_1681751730823_436" n="N004"/>alcuni la scrivono <placeName>Rhacelo</placeName> per la spiratione come è detto più oltre<ptr target="r56_8"/>.
             </ab>
          </div>
       
-         <div xml:id="p6_4">
+         <div type="entry" xml:id="r6_4">
            <head facs="#facs_6_TextRegion_1692633444609_68">
                     <lb facs="#facs_6_line_1692633444694_70" n="N001"/>RACILIANO,</head>
                 <ab facs="#facs_6_TextRegion_1692633444608_67">
                     <lb facs="#facs_6_line_1692633444694_71" n="N001"/>et Racilianvm, fu villa et agere di Marco Racilio nel paese <placeName ref="#gabi">Gabino</placeName> ove fu lo suo monu<lb facs="#facs_6_r1l8" n="N002" break="no"/>mento, rente la <placeName ref="#viaprenestina">via Praenestina Gabina</placeName>, due miglia discosto a <placeName ref="#zagarolo">Zagarolo</placeName> castello dove fu l'antica
                     <lb facs="#facs_6_r1l9" n="N003"/>
                     <placeName ref="#gabi">Gabio</placeName>. Della cui fameglia fu Racilio tribuno della plebe della clodiana fattione, del quale fa
-                    <lb facs="#facs_6_r1l10" n="N004"/>menzione nell'<bibl>Epistole Cicerone</bibl>.
+                    <lb facs="#facs_6_r1l10" n="N004"/>menzione nell'<bibl ref="cic_">Epistole Cicerone</bibl>.
             </ab>
          </div>
       
-         <div xml:id="p6_5">
+         <div type="entry" xml:id="r6_5">
            <head facs="#facs_6_TextRegion_1692631245156_272">
                     <lb facs="#facs_6_line_1692631245232_274" n="N001"/>
                     <placeName>RACOTE</placeName>,</head>
@@ -3518,7 +3530,7 @@
             </ab>
          </div>
       
-         <div xml:id="p6_6">
+         <div type="entry" xml:id="r6_6">
            <head facs="#facs_6_TextRegion_1692631251888_280">
                     <lb facs="#facs_6_line_1700840133159_280" n="N001"/>RACII,</head>
                 <ab facs="#facs_6_TextRegion_1692631251888_279">
@@ -3528,10 +3540,10 @@
             <pb facs="#facs_7" n="7" xml:id="img_0007"/>
          </div>
       
-         <div xml:id="p7_1">
+         <div type="entry" xml:id="r7_1">
            <head facs="#facs_7_TextRegion_1692633756656_135">
                     <lb facs="#facs_7_line_1692633756742_138" n="N001"/>
-                    <placeName>RADANUSIA</placeName>
+                    <placeName>RADANUSIA</placeName>,
                 </head>
                 <ab facs="#facs_7_TextRegion_1692633756657_136">
                     <lb facs="#facs_7_line_1692633756743_139" n="N001"/>è città della <placeName>Massalia</placeName> nella <placeName>libystica celtica</placeName>, donde <bibl ref="#steph_byz">Stephano</bibl> forma il nome gentile RADANUSIA
@@ -3540,7 +3552,7 @@
             </ab>
          </div>
       
-         <div xml:id="p7_2">
+         <div type="entry" xml:id="r7_2">
            <head facs="#facs_7_TextRegion_1692633763152_144">
                     <lb facs="#facs_7_line_1692633763244_146" n="N001"/>RADAGASIANA,</head>
                 <ab facs="#facs_7_TextRegion_1692633763152_143">
@@ -3549,7 +3561,7 @@
             </ab>
          </div>
       
-         <div xml:id="p7_3">
+         <div type="entry" xml:id="r7_3">
            <head facs="#facs_7_TextRegion_1692633768601_151">
                     <lb facs="#facs_7_line_1692633768693_153" n="N001"/>
                     <seg subtype="monument" type="object" source="https://database.census.de/#/detail/12019724">RAEMIANA</seg>,</head>
@@ -3561,28 +3573,28 @@
             </ab>
          </div>
       
-         <div xml:id="p7_4">
+         <div type="entry" xml:id="r7_4">
            <head facs="#facs_7_TextRegion_1692633783503_160">
                     <lb facs="#facs_7_line_1692633783590_162" n="N001"/>
                     <placeName>RAEA</placeName>,</head>
                 <ab facs="#facs_7_TextRegion_1692633783502_159">
                     <lb facs="#facs_7_line_1692633783590_163" n="N001"/>è citta non molto grande nella <placeName>Scythia</placeName> et città di <placeName>Hyrcania</placeName> habitata già da isdraeliti, dale
-                    <lb facs="#facs_7_line_1697540162454_237" n="N002"/>quali il cittadino secondo <bibl ref="#steph_byz">Stephano</bibl> si dice raeaeus, alla greca ΡΑΙΑΙΟΣ et nel plurale hegesippo
+                    <lb facs="#facs_7_line_1697540162454_237" n="N002"/>quali il cittadino secondo <bibl ref="#steph_byz">Stephano</bibl> si dice raeaeus, alla greca ΡΑΙΑΙΟΣ et nel plurale <bibl ref="#hegesipp">hegesippo</bibl>
                     <lb facs="#facs_7_line_1697540171062_242" n="N003"/>raeaeneiti. Onde potemo dire Raeo et Raeaenite et Raeus, et alcuni la scriveno Rhaea perla H che
                     <lb facs="#facs_7_line_1697540183446_249" n="N004"/>non è di necessità.
             </ab>
          </div>
       
-         <div xml:id="p7_5">
+         <div type="entry" xml:id="r7_5">
            <head facs="#facs_7_TextRegion_1692633790853_167">
                     <lb facs="#facs_7_line_1692633790945_169" n="N001"/>RAETEI,</head>
                 <ab facs="#facs_7_TextRegion_1692633790853_166">
                     <lb facs="#facs_7_line_1692633790945_170" n="N001"/>o vero come i greci dicono sono gente nel tyrrhenico paese et li scrivono ΡΑΙΤΟΙ,
-                    <lb facs="#facs_7_line_1697540443841_336" n="N002"/>come usa il <bibl>Gramatico delle città</bibl>, et sono popoli della <placeName ref="#rezia">Raetia</placeName> come è detto più oltre al suo luogo<ptr target="#p8_1"/>.
+                    <lb facs="#facs_7_line_1697540443841_336" n="N002"/>come usa il <bibl>Gramatico delle città</bibl>, et sono popoli della <placeName ref="#rezia">Raetia</placeName> come è detto più oltre al suo luogo<ptr target="#r8_1"/>.
             </ab>
          </div>
       
-         <div xml:id="p7_6">
+         <div type="entry" xml:id="r7_6">
            <head facs="#facs_7_TextRegion_1692633799340_174">
                     <lb facs="#facs_7_line_1692633799430_177" n="N001"/>
                     <placeName>RAETIARIA</placeName>,</head>
@@ -3593,13 +3605,17 @@
             </ab>
          </div>
       
-         <div xml:id="p7_7">
+         <div type="entry" xml:id="r7_7">
            <head facs="#facs_7_TextRegion_1692633807325_181">
                     <lb facs="#facs_7_line_1692633807419_183" n="N001"/>RAESIANO,</head>
                 <ab facs="#facs_7_TextRegion_1692633807325_180">
                     <lb facs="#facs_7_line_1692633807419_184" n="N001"/>è nome di possessione et di villa nella <placeName ref="#viaappia">via Appia</placeName> della fameglia <seg subtype="monument" type="object">Raesia, dove havea il monu<lb facs="#facs_7_line_1697545522062_406" n="N002" break="no"/>mento</seg> presso quello della fameglia Livinia, dove furono trovati queste intitulationi cavandosi nelle rovi<lb facs="#facs_7_line_1697545524613_411" n="N003" break="no"/>ne.
             </ab>
-                <figure>
+                <figure xml:id="fig01_17">
+                  <figDesc>
+                     <term corresp="#iconclass" ref="https://iconclass.org/49L8">inscription</term>
+                     <term corresp="#iconclass" ref="https://iconclass.org/34B113">watch-dog, dog watching</term>
+                    </figDesc>
                     <ab facs="#facs_7_region_1693151415520_157">
                     <lb facs="#facs_7_line_1693151430103_162" n="N001"/>
                         <seg subtype="inscription" type="object" source="http://database.census.de/easydb/censusID=162026 " xml:lang="la">DIANAE RAESIANAE
@@ -3628,7 +3644,7 @@
                     <lb facs="#facs_8_line_1641294358921_1783" n="N002"/>4</fw>
          </div>
       
-         <div xml:id="p8_1">
+         <div type="entry" xml:id="r8_1">
            <head facs="#facs_8_TextRegion_1692634113538_272">
                     <lb facs="#facs_8_line_1692634113673_275" n="N001"/>
                     <placeName ref="#rezia">RAETEIA</placeName>,</head>
@@ -3648,7 +3664,7 @@
                     <lb facs="#facs_8_r1l16" n="N016"/>altre provincie in cui esso imperatore havea fatte alcune cose per <unclear>utili</unclear> et fermamento d'esse provincie, come
                     <lb facs="#facs_8_r1l17" n="N017"/>particolarmente nella <placeName ref="#rezia">Rhaetia</placeName> et nella <placeName>Gallica</placeName>, ansi per insino all'<placeName>India</placeName> ove erano li confini dell'imperio.
                     <lb facs="#facs_8_r1l18" n="N018"/>Per tutto haveano poste le legioni per frenare coloro che volevano violentare i termini voltando le spalle alle fede.
-                    <lb facs="#facs_8_r1l19" n="N019"/>Ordunque della <placeName ref="#rezia">Raetia</placeName> scrive <bibl ref="#pli_hn_3_XIX_XX">Plinio, nel libro terzo al capo decimo nono et al capo ventesimo</bibl>, che l'<placeName ref="#alpi">Alpi</placeName> sono habita<lb facs="#facs_8_r1l20" n="N020" break="no"/>te da molti populi et li più nobili sono quelli che <unclear>vengono</unclear> da <placeName ref="#pola">Pola</placeName> alla regione di <placeName ref="#trieste">Trieste</placeName>, ove sono sacussi, su<lb facs="#facs_8_r1l21" n="N021" break="no"/>bocrini, atali, manocaleni et presso a <placeName ref="#carni">Carni</placeName> quegli che già furono detti taurisci che hoggidi sono detti norici  <note place="margin-right" facs="#facs_8_TextRegion_1643801143420_858">
+                    <lb facs="#facs_8_r1l19" n="N019"/>Ordunque della <placeName ref="#rezia">Raetia</placeName> scrive <bibl ref="#plin_hn_3_XIX_XX">Plinio, nel libro terzo al capo decimo nono et al capo ventesimo</bibl>, che l'<placeName ref="#alpi">Alpi</placeName> sono habita<lb facs="#facs_8_r1l20" n="N020" break="no"/>te da molti populi et li più nobili sono quelli che <unclear>vengono</unclear> da <placeName ref="#pola">Pola</placeName> alla regione di <placeName ref="#trieste">Trieste</placeName>, ove sono sacussi, su<lb facs="#facs_8_r1l21" n="N021" break="no"/>bocrini, atali, manocaleni et presso a <placeName ref="#carni">Carni</placeName> quegli che già furono detti taurisci che hoggidi sono detti norici  <note place="margin-right" facs="#facs_8_TextRegion_1643801143420_858">
                     <lb facs="#facs_8_line_1641294397853_1798" n="N001"/>
                     <placeName ref="#trieste">Trieste</placeName> <unclear>Terg</unclear>
                     <lb facs="#facs_8_line_1641294401016_1803" n="N002"/>stes città</note>
@@ -3665,7 +3681,7 @@
                     <lb facs="#facs_8_r1l35" n="N035"/>il raetico essercito prima dal grande Augusto et poscia rinovato da Hadriano accio ché fusse freno alle in<lb facs="#facs_8_r1l36" n="N036" break="no"/>cursioni dele genti dila dell'<placeName ref="#alpi">Alpi</placeName>, come scrisse <bibl>Mauritio bybliothecario lateranense in una sua epistola</bibl>. Et
                     <lb facs="#facs_8_r1l37" n="N037"/>questi raeti popoli sendo pieghevoli più che l'altri habitatori nell'<placeName ref="#alpi">Alpi</placeName> non furono scritti i nomi loro per
                     <lb facs="#facs_8_r1l38" n="N038"/>tropheo come dell'altre nationi alpinee che sottomesse per forza da Augusto, per ciò che aderendosi alla for<lb facs="#facs_8_r1l39" n="N039" break="no"/>tuna d'esso imperatore rimasero come amici liberi et quei che furono riputati nimici soli furono nota<lb facs="#facs_8_r1l40" n="N040" break="no"/>ti et scritti nel tropheo che Augusto dedicò nell'<placeName ref="#alpi">Alpi</placeName> et ciò fece come superati et abbassati nella loro ferocità.
-                    <lb facs="#facs_8_r1l41" n="N041"/>Scrive <bibl ref="#fleg">Phegonte Tralliano</bibl> che, essendo in <placeName ref="#atene">Athene</placeName> prefetto Dionophilo et in <placeName ref="#roma">Roma</placeName> Quinto Veratio et Gneo
+                    <lb facs="#facs_8_r1l41" n="N041"/>Scrive <bibl ref="#phleg">Phegonte Tralliano</bibl> che, essendo in <placeName ref="#atene">Athene</placeName> prefetto Dionophilo et in <placeName ref="#roma">Roma</placeName> Quinto Veratio et Gneo
                     <lb facs="#facs_8_r1l42" n="N042"/>Pompeio Gallo consoli, una donna partorì nelli raetij di uno huomo practorio mogliere un mostro et in
                     <lb facs="#facs_8_r1l43" n="N043"/>
                     <placeName ref="#roma">Roma</placeName> un'altra partorì una simia che fu la moglie di Cornelio Gallicano et havea il capo di tauro come uno
@@ -3692,7 +3708,7 @@
                     <placeName>Raetico</placeName> et Raetionis, è nome di monte nella sudetta <placeName ref="#rezia">Raetia</placeName> habitato da raetij et rhetico si dice l'exercito et
                     <lb facs="#facs_9_r1l16" n="N002"/>raetica ognicosa appartenente alla <placeName ref="#rezia">Raetia</placeName> et Raetico è nome di gigante et si scrive anchora per H, Rhetico,
                     <lb facs="#facs_9_r1l17" n="N003"/>lo quale si converse in leone, combattendo fu ucciso come dice <bibl>Diodoro Syracosano</bibl> et si scrive come Rheto centauro
-                    <lb facs="#facs_9_r1l18" n="N004"/>figliuolo di Ixione come scrive <bibl ref="#luc">Lucano</bibl>, ma questo non è a questo proposito per altro detto se non perdire come si scri<lb facs="#facs_9_r1l19" n="N005" break="no"/>vono indifferentemente i detti nomi che sono simiglevoli.
+                    <lb facs="#facs_9_r1l18" n="N004"/>figliuolo di Ixione come scrive <bibl ref="#lucan">Lucano</bibl>, ma questo non è a questo proposito per altro detto se non perdire come si scri<lb facs="#facs_9_r1l19" n="N005" break="no"/>vono indifferentemente i detti nomi che sono simiglevoli.
             </ab>
             <pb facs="#facs_10" n="10" xml:id="img_0010"/>
             <fw type="page-number" facs="#facs_10_region_1641287125761_1365" place="top">
@@ -3705,7 +3721,7 @@
                     <lb facs="#facs_12_line_1641287205379_1402" n="N002"/>6</fw>
          </div>
       
-         <div xml:id="p12_1">
+         <div type="entry" xml:id="r12_1">
            <head facs="#facs_12_region_1692784580929_753">
                     <lb facs="#facs_12_line_1692784227489_644" n="N001"/>
                     <placeName ref="#rey">RAGA</placeName>,</head>
@@ -3719,7 +3735,7 @@
             </ab>
          </div>
       
-         <div xml:id="p12_2">
+         <div type="entry" xml:id="r12_2">
            <head facs="#facs_12_TextRegion_1692784246161_651">
                     <lb facs="#facs_12_line_1692784246297_654" n="N001"/>
                     <placeName>RAGUSI</placeName>,</head>
@@ -3729,7 +3745,7 @@
             </ab>
          </div>
       
-         <div xml:id="p12_3">
+         <div type="entry" xml:id="r12_3">
            <head facs="#facs_12_TextRegion_1692784253478_657">
                     <lb facs="#facs_12_line_1692784253610_660" n="N001"/>
                     <placeName>RAFEI</placeName>,</head>
@@ -3740,7 +3756,7 @@
             </ab>
          </div>
       
-         <div xml:id="p12_4">
+         <div type="entry" xml:id="r12_4">
            <head facs="#facs_12_TextRegion_1692784267162_667">
                     <lb facs="#facs_12_line_1692784267303_670" n="N001"/>
                     <placeName ref="#antibes">RAIGNY</placeName>,</head>
@@ -3749,7 +3765,7 @@
             </ab>
          </div>
       
-         <div xml:id="p12_5">
+         <div type="entry" xml:id="r12_5">
            <head facs="#facs_12_TextRegion_1692784273377_674">
                     <lb facs="#facs_12_line_1692784273513_677" n="N001"/>
                     <placeName>RAMA</placeName>,</head>
@@ -3760,7 +3776,7 @@
             </ab>
          </div>
       
-         <div xml:id="p12_6">
+         <div type="entry" xml:id="r12_6">
            <head facs="#facs_12_TextRegion_1692784333842_690">
                     <lb facs="#facs_12_line_1692784333982_693" n="N001"/>
                     <placeName>RAMIDAVA</placeName>,</head>
@@ -3769,7 +3785,7 @@
             </ab>
          </div>
       
-         <div xml:id="p12_7">
+         <div type="entry" xml:id="r12_7">
            <head facs="#facs_12_TextRegion_1692784348812_700">
                     <lb facs="#facs_12_line_1692784348951_703" n="N001"/>RAMNETE,</head>
                 <ab facs="#facs_12_TextRegion_1692784348811_699">
@@ -3777,7 +3793,7 @@
             </ab>
          </div>
       
-         <div xml:id="p12_8">
+         <div type="entry" xml:id="r12_8">
            <head facs="#facs_12_TextRegion_1692784367006_706">
                     <lb facs="#facs_12_line_1692784367144_709" n="N001"/>RAMNENSI,</head>
                 <ab facs="#facs_12_TextRegion_1692784367006_707">
@@ -3787,12 +3803,12 @@
             <pb facs="#facs_13" n="13" xml:id="img_0013"/>
          </div>
       
-         <div xml:id="p13_1">
+         <div type="entry" xml:id="r13_1">
            <head facs="#facs_13_TextRegion_1692784855103_821">
                     <lb facs="#facs_13_line_1692786196864_877" n="N001"/>RHAMNO,</head>
                 <ab facs="#facs_13_TextRegion_1715673362674_327">
                     <lb facs="#facs_13_line_1692786213789_884" n="N001"/>Rhamnus, i greci ΡΑΜΝΟΥΣ, è nome di popolo dela tribù Aeantide, come scrivono <bibl ref="#paus">Pausania</bibl>
-                    <lb facs="#facs_13_r2l2" n="N002"/>et <bibl ref="steph_byz">Stephano</bibl>, di donde colui dela tribù si dice <unclear>rhamnusius</unclear> et <unclear>rhamnusio</unclear> et <unclear>rhamnusia</unclear> la
+                    <lb facs="#facs_13_r2l2" n="N002"/>et <bibl ref="#steph_byz">Stephano</bibl>, di donde colui dela tribù si dice <unclear>rhamnusius</unclear> et <unclear>rhamnusio</unclear> et <unclear>rhamnusia</unclear> la
                     <lb facs="#facs_13_r2l3" n="N003"/>femina come <unclear>rhamnusis</unclear> et il nome topico cio è di colui del luogo ΡΑΜΝΟΥΝΤΟΘΕΝ et ΡΑΜ<lb facs="#facs_13_r2l4" n="N004" break="no"/>ΝΟΥΝΤΑΔΕ la donna, come ancho ΡΑΜΝΟΥΝΤΙ. È <placeName ref="#ramnunte">Rhamno</placeName> dunque <unclear>municipio</unclear> dell'
                     <lb facs="#facs_13_r2l5" n="N005"/>
                     <placeName ref="#attica">Attica</placeName>, secondo dicono <bibl ref="#strab">Strabone</bibl> et <bibl ref="#suda">Suida</bibl>, dove prima Antiphone fiorì nell'eloquen<lb facs="#facs_13_r2l6" n="N006" break="no"/>tia, onde da lui furono detti gli huomini eruditi che nelli proverbij scrissero bel<lb facs="#facs_13_r2l7" n="N007" break="no"/>le et chiare cose, la onde rhamnus fu detto l'huomo erudito et dotto. Scrivono alcuni
@@ -3802,23 +3818,28 @@
                     </placeName>, per li accenti circonflessi il che
                     <lb facs="#facs_13_r2l9" n="N009"/>è stato trovato da quei che hanno voluto per via di accenti et di punti destinguere la voce,
                     <lb facs="#facs_13_r2l10" n="N010"/>non dimeno non se ne trova contezza alcuna nelle antichità.
-                    <lb facs="#facs_13_r2l11" n="N011"/>
-                    <rs type="all_god">
-                        <unclear>RHAMNOS</unclear>
-                    </rs>, presso dela scrittura si chiama ogni peccato et i greci lo dicano come cosa
+                         </ab>
+                        <div type="sub-entry" xml:id="r13_2">
+            <head facs="#facs_13_TextRegion_1756221159020_139">
+               <lb facs="#facs_13_line_1756221159163_142" n="N001"/>
+                        <rs type="all_god">
+                            <unclear>RHAMNOS</unclear>
+                        </rs>,</head>
+            <ab facs="#facs_13_TextRegion_1756221159017_138">
+               <lb facs="#facs_13_line_1756221159151_141" n="N001"/>presso dela scrittura si chiama ogni peccato et i greci lo dicano come cosa
                     <lb facs="#facs_13_r2l12" n="N012"/>capace di disastro in varij casi ricevuti. Da <rs type="all_god">rhamnus</rs> donque si dice la <rs type="all_god">Fortuna rhamnu
-                    <lb facs="#facs_13_line_1641548127724_12" n="N013"/>sia</rs> et<rs type="all_god">Nemesis</rs>, dove prima fu dedicata in <unclear>specie</unclear> di <rs type="all_god">Venere</rs>
+                    <lb facs="#facs_13_line_1641548127724_12" n="N013"/>sia</rs> et <rs type="all_god">Nemesis</rs>, dove prima fu dedicata in <unclear>specie</unclear> di <rs type="all_god">Venere</rs>
                     <lb facs="#facs_13_r2l13" n="N014"/>
                     <add>et di <rs type="all_god">Pallade</rs>
                     </add>
                     <lb facs="#facs_13_line_1641548127722_11" n="N015"/>col ramo et pomi in mano <unclear>gestare</unclear>
                     <lb facs="#facs_13_r2l15" n="N016"/>come piace a <bibl ref="#suda">Suida</bibl>. Alcuni dicono che fu madre di <unclear>Erecheheo</unclear> et a lei fu da esso consecrata per
                     <lb facs="#facs_13_r2l16" n="N017"/>ciò che quivi regnava. Alcuni interpretano essere la <rs type="all_god">Sapientia</rs> et <rs type="all_god">Giustitia</rs> che dal ciel discende et
-                    <lb facs="#facs_13_r2l17" n="N018"/>castiga tutti gli impij che sotto colore di religione fanno male et contra gli ingrati vendicatri<lb facs="#facs_13_r2l18" n="N019" break="no"/>ce, della quale havemo detto assai nel luogo più su delle medaglie ove in più modi la formarono.
+                    <lb facs="#facs_13_r2l17" n="N018"/>castiga tutti gli impij che sotto colore di religione fanno male et contra gli ingrati vendicatri<lb facs="#facs_13_r2l18" n="N019" break="no"/>ce, della quale havemo detto assai nel luogo più su delle medaglie<ptr target="?"/> ove in più modi la formarono.
                     <lb facs="#facs_13_r2l19" n="N020"/>Fu in questo luogo nel <seg subtype="monument" type="object" source="https://database.census.de/#/detail/12019730">tempio una imagine tra l'altre di essa dea opera di Phidia con questa 
                     <lb facs="#facs_13_r2l20" n="N021"/>intutilatione tutta del marmo pario et secondo concesso gli fu da Agoracrito Pario amatore suo
                     <lb facs="#facs_13_r2l21" n="N022"/>formosissimo, QVI ET OLYMPIAI, DIGITO IOVIS INSCRIPSIT, ΑΥΓΑΡΚΗΣ. id. est</seg>.,di sua sorte con<lb facs="#facs_13_r2l22" n="N023" break="no"/>tento o assoluto. Adrasto re, pochissimo fortunato, fu lo primo che le consecrò <seg subtype="monument" type="object" source="https://database.census.de/#/detail/12019791">un'altra imagine
-                    <lb facs="#facs_13_r2l23" n="N024"/>et fece il tempio a lei et la chiamò <rs type="all_god">Fortuna adrasteia</rs> ch'era informa di <rs type="all_god">Minerva</rs> con le ali su<lb facs="#facs_13_r2l24" n="N025" break="no"/>gli homeri</seg>. Alcuni scrivono<rs type="all_god">rhamnusia Minerva</rs>, altri la <rs type="all_god">Fortuna rhamnusia</rs> et <rs type="all_god">Venere rham<lb facs="#facs_13_r2l25" n="N026" break="no"/>nusia</rs>, et<placeName>Rhamnunte</placeName> la città et Rhanno et Rhamnusia la tribù presso della quale fu il fonte dove
+                    <lb facs="#facs_13_r2l23" n="N024"/>et fece il tempio a lei et la chiamò <rs type="all_god">Fortuna adrasteia</rs> ch'era informa di <rs type="all_god">Minerva</rs> con le ali su<lb facs="#facs_13_r2l24" n="N025" break="no"/>gli homeri</seg>. Alcuni scrivono <rs type="all_god">rhamnusia Minerva</rs>, altri la <rs type="all_god">Fortuna rhamnusia</rs> et <rs type="all_god">Venere rham<lb facs="#facs_13_r2l25" n="N026" break="no"/>nusia</rs>, et<placeName>Rhamnunte</placeName> la città et Rhanno et Rhamnusia la tribù presso della quale fu il fonte dove
                     <lb facs="#facs_13_r2l26" n="N027"/>Narcysso vedendose la prima volta se innamorò di se istesso et visi annegò dentro et fu mutato in fio<lb facs="#facs_13_r2l27" n="N028" break="no"/>re del suo nome, ove anchora Echo fu mutata in petra che rispondea a Narcysso quando quello chia<lb facs="#facs_13_r2l28" n="N029" break="no"/>mava la falsa effigie che vedea di se istesso, lo quale fonte era chiarissimo suo specchio. Onde <bibl ref="ov_met_3_405_417">Ovidio
                     <lb facs="#facs_13_r2l29" n="N030"/>nel terzo della Metamorphose</bibl> così ne parla nell'amor del pulcherrimo Narcysso de sé amante.<lb facs="#facs_13_r2l30" n="N031"/>
                     <quote ref="#ov_met_3_405_417">SIC AMET IPSE LICET, SI NON POTIATVR AMATO.
@@ -3840,16 +3861,17 @@
                     </placeName> nello presidio rhamnusio
                     <lb facs="#facs_13_r2l45" n="N046"/>come ogni greco scrittore ne fa menzione.
             </ab>
+           </div> 
          </div>
       
-         <div xml:id="p13_2">
+         <div type="entry" xml:id="r13_2">
            <head facs="#facs_13_TextRegion_1692786053798_839">
                     <lb facs="#facs_13_line_1692786053915_842" n="N001"/>
                     <placeName>RAITO</placeName>,</head>
                 <ab facs="#facs_13_TextRegion_1692786053798_840">
                     <lb facs="#facs_13_line_1692786053916_843" n="N001"/>
                     <placeName>Rhaito</placeName>, <placeName>Raitus</placeName>, è nome della città di <placeName ref="#giudea">Iudaea</placeName> che in varij modi la scrivono, con diphtongo
-                    <lb facs="#facs_13_r2l47" n="N002"/>et senza esso, come ne parla <bibl ref="#ruf">Rufino nelle cose di santi patri</bibl>, dalla quale rahaitopolite il cittadino
+                    <lb facs="#facs_13_r2l47" n="N002"/>et senza esso, come ne parla <bibl ref="#rufin">Rufino nelle cose di santi patri</bibl>, dalla quale rahaitopolite il cittadino
                     <lb facs="#facs_13_r2l48" n="N003"/>all'uso aegyptiaco et nell'uso latino raitusio, rhaitusense et nel greco ΡΑΙΤΟΣ ΠΟΛΙΣ et il citta<lb facs="#facs_13_r2l49" n="N004" break="no"/>dino ΡΑΙΤΟΠΟΛΙΤΗΣ.
             </ab>
                 <pb facs="#facs_14" n="14" xml:id="img_0014"/>
@@ -3858,7 +3880,7 @@
                     <lb facs="#facs_14_line_1641287496650_1439" n="N002"/>7</fw>
          </div>
       
-         <div xml:id="p14_1">
+         <div type="entry" xml:id="r14_1">
            <head facs="#facs_14_TextRegion_1692786315907_928">
                     <lb facs="#facs_14_line_1692786315951_932" n="N001"/>
                     <placeName ref="#rhapta">RAPTA</placeName>,</head>
@@ -3871,18 +3893,18 @@
             </ab>
          </div>
       
-         <div xml:id="p14_2">
+         <div type="entry" xml:id="r14_2">
            <head facs="#facs_14_TextRegion_1692786402218_959">
                     <lb facs="#facs_14_line_1692786402292_964" n="N001"/>
                     <placeName>RARENTO</placeName>,</head>
                 <ab facs="#facs_14_TextRegion_1692786402218_958">
-                    <lb facs="#facs_14_line_1692786402290_961" n="N001"/>Raventus, ΡΑΡΕΝΤΟΣ, è citta d'<placeName ref="#italia">Italia</placeName> presso di <bibl ref="steph_byz">Stephano</bibl> donde deriva rarentino overo
+                    <lb facs="#facs_14_line_1692786402290_961" n="N001"/>Raventus, ΡΑΡΕΝΤΟΣ, è citta d'<placeName ref="#italia">Italia</placeName> presso di <bibl ref="#steph_byz">Stephano</bibl> donde deriva rarentino overo
                     <lb facs="#facs_14_r1l6" n="N002"/>ΡΑΡΕΝΤΙΝΟΣ, come vuole <bibl ref="#dion_hal">Dionysio Alicarnasseo</bibl>, ma in quale parte italica non lo dicono.
             </ab>
                 <pb facs="#facs_15" n="15" xml:id="img_0015"/>
          </div>
       
-         <div xml:id="p15_1">
+         <div type="entry" xml:id="r15_1">
            <head facs="#facs_15_TextRegion_1692786499005_1005">
                     <lb facs="#facs_15_line_1692786499051_1007" n="N001"/>
                     <placeName ref="#rharion">RARIO</placeName>,</head>
@@ -3894,7 +3916,7 @@
                     <lb facs="#facs_15_r1l4" n="N004"/>mostrò l'uso da fare le pizze o fogaccie et la farratione, onde la dissero <rs type="all_god">Raria matre</rs> in questo suono,
                     <lb facs="#facs_15_r1l5" n="N005"/>
                     <rs type="all_god">ΡΑΡΙΑ ΜΗΤΗΡ</rs> et ΡΑΡΙΑ Η <unclear>ΑΗΜΗΤΗΡ</unclear> et vi veneravano <rs type="all_god">Apolline</rs> et Ptriptolemo predicattore delle frugie
-                    <lb facs="#facs_15_r1l6" n="N006"/>cereali, per ché dicono che <rs type="all_god">Cerere</rs> albergò con Raro, <unclear>avo</unclear> di Triptolemo et di Baubona, fanciulla che ralle<lb facs="#facs_15_r1l7" n="N007" break="no"/>grò <rs type="all_god">Cerere</rs> per le sue burle et dal medesimo luogo fu detta <rs type="all_god">ravia Diana</rs> et scrivesi <placeName ref="#rharion">Rhario</placeName> per spira<lb facs="#facs_15_r1l8" n="N008" break="no"/>tione come è detto più oltre nell'altro suo luogo<ptr target="p.56"/>.
+                    <lb facs="#facs_15_r1l6" n="N006"/>cereali, per ché dicono che <rs type="all_god">Cerere</rs> albergò con Raro, <unclear>avo</unclear> di Triptolemo et di Baubona, fanciulla che ralle<lb facs="#facs_15_r1l7" n="N007" break="no"/>grò <rs type="all_god">Cerere</rs> per le sue burle et dal medesimo luogo fu detta <rs type="all_god">ravia Diana</rs> et scrivesi <placeName ref="#rharion">Rhario</placeName> per spira<lb facs="#facs_15_r1l8" n="N008" break="no"/>tione come è detto più oltre nell'altro suo luogo<ptr target="#r56_2"/>.
             </ab>
                 <pb facs="#facs_16" n="16" xml:id="img_0016"/>
                 <fw type="page-number" facs="#facs_16_region_1641287572269_1452" place="top">
@@ -3903,12 +3925,12 @@
                 <pb facs="#facs_17" n="17" xml:id="img_0017"/>
          </div>
       
-         <div xml:id="p17_1">
+         <div type="entry" xml:id="r17_1">
            <head facs="#facs_17_TextRegion_1692786544106_1023">
                     <lb facs="#facs_17_line_1692786544189_1026" n="N001"/>
                     <placeName ref="#rhapanea">RAPHANEAE</placeName>,</head>
                 <ab facs="#facs_17_TextRegion_1692786544106_1022">
-                    <lb facs="#facs_17_line_1692786544188_1025" n="N001"/>è nome della città detta ancho <placeName ref="#rhapanea">Raphaneas</placeName> come la denominò il <bibl>Scepsio</bibl>. È picciola
+                    <lb facs="#facs_17_line_1692786544188_1025" n="N001"/>è nome della città detta ancho <placeName ref="#rhapanea">Raphaneas</placeName> come la denominò il <bibl ref="#metrod_sceps">Scepsio</bibl>. È picciola
                     <lb facs="#facs_17_r1l2" n="N002"/>citta della <placeName ref="#siria">Syria</placeName> donde <bibl ref="#steph_byz">Stephano</bibl> forma <unclear>Raphaneotia</unclear>, così ΡΑΦΑΝΕΩΤΗΣ, come da <unclear>Pelae</unclear>
                     <lb facs="#facs_17_r1l3" n="N003"/>
                     <unclear>peliote</unclear> o <unclear>ΠΗΛΙΩΤΗΣ</unclear>, et da Heraclea, ΗΡΑΚΛΕΩΤΗΣ, sicome è detto nelle miscellanie
@@ -3916,37 +3938,37 @@
             </ab>
          </div>
       
-         <div xml:id="p17_2">
+         <div type="entry" xml:id="r17_2">
            <head facs="#facs_17_TextRegion_1692786622293_1040">
                     <lb facs="#facs_17_line_1692786622378_1043" n="N001"/>
                     <placeName ref="#rhapanea">RAPHANEA</placeName>,</head>
                 <ab facs="#facs_17_TextRegion_1692786622293_1039">
-                    <lb facs="#facs_17_line_1692786622378_1042" n="N001"/>è la sunominata<ptr target="p.17"/> città nella <placeName ref="#siria">Syria</placeName> o <placeName ref="#siria">Soria</placeName> regione secondo la scrive <bibl ref="#ptol">Ptolemaeo</bibl>.
+                    <lb facs="#facs_17_line_1692786622378_1042" n="N001"/>è la sunominata<ptr target="r17_1"/> città nella <placeName ref="#siria">Syria</placeName> o <placeName ref="#siria">Soria</placeName> regione secondo la scrive <bibl ref="#ptol">Ptolemaeo</bibl>.
             </ab>
          </div>
       
-         <div xml:id="p17_3">
+         <div type="entry" xml:id="r17_3">
            <head facs="#facs_17_TextRegion_1692786649526_1051">
                     <lb facs="#facs_17_line_1692786649615_1054" n="N001"/>
                     <placeName>RAPHEIA</placeName>,</head>
                 <ab facs="#facs_17_TextRegion_1692786649526_1050">
-                    <lb facs="#facs_17_line_1692786649615_1053" n="N001"/>et <placeName>ΡΑΦΕΙΑ</placeName>, è citta della <placeName ref="#siria">Syria</placeName> et il nome gentile, secondo <bibl ref="steph_byz">Stephano</bibl>, raphiote, in
+                    <lb facs="#facs_17_line_1692786649615_1053" n="N001"/>et <placeName>ΡΑΦΕΙΑ</placeName>, è citta della <placeName ref="#siria">Syria</placeName> et il nome gentile, secondo <bibl ref="#steph_byz">Stephano</bibl>, raphiote, in
                     <lb facs="#facs_17_r1l7" n="N002"/>questo modo nella lingua greca, ΡΑΦΙΩΤΗΣ, come disse <bibl>Dionysio nella sua Historia</bibl>.
             </ab>
          </div>
       
-         <div xml:id="p17_4">
+         <div type="entry" xml:id="r17_4">
            <head facs="#facs_17_TextRegion_1692786687084_1066">
                     <lb facs="#facs_17_line_1692786687170_1069" n="N001"/>
                     <placeName ref="#rama">RAPHIA</placeName>,</head>
                 <ab facs="#facs_17_TextRegion_1692786687084_1065">
-                    <lb facs="#facs_17_line_1692786687170_1068" n="N001"/>è città della <placeName ref="#giudea">Iudaea Palaestina</placeName> che fu detta <placeName ref="#rama">Ramà</placeName> come è detto piu di sopra in <placeName ref="#rama">Ramà<ptr target="p.12"/>
+                    <lb facs="#facs_17_line_1692786687170_1068" n="N001"/>è città della <placeName ref="#giudea">Iudaea Palaestina</placeName> che fu detta <placeName ref="#rama">Ramà</placeName> come è detto piu di sopra in <placeName ref="#rama">Ramà<ptr target="r12_5"/>
                     </placeName>, dalla
                     <lb facs="#facs_17_r1l9" n="N002"/>quale raphiaei et ramaei.
             </ab>
          </div>
       
-         <div xml:id="p17_5">
+         <div type="entry" xml:id="r17_5">
            <head facs="#facs_17_TextRegion_1692786714568_1083">
                     <lb facs="#facs_17_r1l10" n="N001"/>
                     <placeName ref="#sala">RASALMA</placeName>, </head>
@@ -3956,7 +3978,7 @@
             </ab>
          </div>
       
-         <div xml:id="p17_6">
+         <div type="entry" xml:id="r17_6">
            <head facs="#facs_17_TextRegion_1692786886753_1160">
                     <lb facs="#facs_17_line_1692786886844_1163" n="N001"/>
                     <placeName ref="#rasocolmo">RASOCULMO</placeName>,</head>
@@ -3966,7 +3988,7 @@
             </ab>
          </div>
       
-         <div xml:id="p17_7">
+         <div type="entry" xml:id="r17_7">
            <head facs="#facs_17_TextRegion_1692786893253_1167">
                     <lb facs="#facs_17_line_1692786893345_1170" n="N001"/>
                     <placeName>RASTIA</placeName>,</head>
@@ -3977,7 +3999,7 @@
             </ab>
          </div>
       
-         <div xml:id="p17_8">
+         <div type="entry" xml:id="r17_8">
            <head facs="#facs_17_TextRegion_1692786902293_1174">
                     <lb facs="#facs_17_line_1692786902391_1177" n="N001"/>RATACENSII,</head>
                 <ab facs="#facs_17_TextRegion_1692786902292_1173">
@@ -3986,14 +4008,14 @@
             </ab>
          </div>
       
-         <div xml:id="p17_9">
+         <div type="entry" xml:id="r17_9">
            <head facs="#facs_17_TextRegion_1692786908590_1181">
                     <lb facs="#facs_17_line_1692786908689_1184" n="N001"/>RATENIO,</head>
                 <ab facs="#facs_17_TextRegion_1692786908590_1180">
-                    <lb facs="#facs_17_line_1692786908688_1183" n="N001"/>RATENIO, Ratenium, ΡΑΤΗΝΙΟΝ, è castello della <placeName ref="#liburnia">Liburnia</placeName> regione, di cui singularmente scrive <bibl ref="#pli_hn_3_XXII">Pli<lb facs="#facs_17_r1l19" n="N002" break="no"/>nio nel terzo libro al capo ventiduoi</bibl>, donde s'ha da scrivere Ratenio, ratenij l'habitatori.</ab>
+                    <lb facs="#facs_17_line_1692786908688_1183" n="N001"/>RATENIO, Ratenium, ΡΑΤΗΝΙΟΝ, è castello della <placeName ref="#liburnia">Liburnia</placeName> regione, di cui singularmente scrive <bibl ref="#plin_hn_3_XXII">Pli<lb facs="#facs_17_r1l19" n="N002" break="no"/>nio nel terzo libro al capo ventiduoi</bibl>, donde s'ha da scrivere Ratenio, ratenij l'habitatori.</ab>
          </div>
       
-         <div xml:id="p17_10">
+         <div type="entry" xml:id="r17_10">
            <head facs="#facs_17_TextRegion_1692786915288_1188">
                     <lb facs="#facs_17_r1l20" n="N001"/>
                     <placeName>RATIASTO</placeName>,</head>
@@ -4003,7 +4025,7 @@
                     <lb facs="#facs_17_r1l21" n="N002"/>donde ratiastonensij i populi, come <rs type="all_god">rastiastona Pallade</rs> iddea già venerata nel luogo, come si trova <seg subtype="coin" type="object">nella me<lb facs="#facs_17_line_1690446908755_534" n="N003" break="no"/>daglia municipale con essa dea et il bove con l'altare</seg>.</ab>
          </div>
       
-         <div xml:id="p17_11">
+         <div type="entry" xml:id="r17_11">
            <head facs="#facs_17_TextRegion_1692786920803_1193">
                     <lb facs="#facs_17_line_1692786920902_1196" n="N001"/>
                     <rs type="all_god">RATIO</rs>,</head>
@@ -4017,7 +4039,7 @@
                 <pb facs="#facs_18" n="18" xml:id="img_0018"/>
          </div>
       
-         <div xml:id="p18_1">
+         <div type="entry" xml:id="r18_1">
            <head facs="#facs_18_TextRegion_1692787446239_1294">
                     <lb facs="#facs_18_line_1692787446337_1297" n="N001"/>
                     <placeName>RATHELSPURG</placeName>,</head>
@@ -4028,7 +4050,7 @@
             </ab>
          </div>
       
-         <div xml:id="p18_2">
+         <div type="entry" xml:id="r18_2">
            <head facs="#facs_18_TextRegion_1692787455463_1303">
                     <lb facs="#facs_18_line_1692787455539_1305" n="N001"/>
                     <placeName>RATISBONA</placeName>,</head>
@@ -4041,7 +4063,7 @@
             </ab>
          </div>
       
-         <div xml:id="p18_3">
+         <div type="entry" xml:id="r18_3">
            <head facs="#facs_18_TextRegion_1692787466891_1311">
                     <lb facs="#facs_18_line_1692787466990_1313" n="N001"/>
                     <seg subtype="monument" type="object" source="https://database.census.de/#/detail/154978">RATUMENNIA,</seg>
@@ -4051,7 +4073,7 @@
             </ab>
          </div>
       
-         <div xml:id="p18_4">
+         <div type="entry" xml:id="r18_4">
            <head facs="#facs_18_TextRegion_1692787616341_1372">
                     <lb facs="#facs_18_line_1692787616411_1374" n="N001"/>RAUDUSCULA,</head>
                 <ab facs="#facs_18_TextRegion_1692787616341_1371">
@@ -4060,7 +4082,7 @@
             </ab>
          </div>
       
-         <div xml:id="p18_5">
+         <div type="entry" xml:id="r18_5">
            <head facs="#facs_18_TextRegion_1692787629940_1379">
                     <lb facs="#facs_18_r1l12" n="N001"/>
                     <placeName>RAUCO</placeName>,</head>
@@ -4071,12 +4093,12 @@
             </ab>
          </div>
       
-         <div xml:id="p18_6">
+         <div type="entry" xml:id="r18_6">
            <head facs="#facs_18_TextRegion_1692787638896_1386">
                     <lb facs="#facs_18_line_1692787638983_1389" n="N001"/>
                     <seg subtype="monument" type="object" source="http://database.census.de/easydb/censusID=152490">RAUDA</seg>,</head>
                 <ab facs="#facs_18_TextRegion_1692787638896_1385">
-                    <lb facs="#facs_18_line_1692787638983_1388" n="N001"/>dicono alcuni ch'è la medesimo <seg subtype="monument" type="object" source="https://database.census.de/#/detail/154978">porta detta Ractumenia</seg> come è nominata più di sopra<ptr target="#p18_3"/>, ma
+                    <lb facs="#facs_18_line_1692787638983_1388" n="N001"/>dicono alcuni ch'è la medesimo <seg subtype="monument" type="object" source="https://database.census.de/#/detail/154978">porta detta Ractumenia</seg> come è nominata più di sopra<ptr target="#r18_3"/>, ma
                     <lb facs="#facs_18_r1l15" n="N002"/>essi si gabano per ché è la Raudusculana la Rauda ch'<unclear>en</unclear> con le valve di raudo cio è di bronzo et
                     <lb facs="#facs_18_r1l16" n="N003"/>vi fu la <seg subtype="sculpture" type="object">effigie di Lucio Minicio Cippo</seg> che potendo doppo <unclear>Romulo</unclear> essere re non volse la signoria de ro<lb facs="#facs_18_r1l17" n="N004" break="no"/>mani. Onde fu eletto Numa Pompilio et egli fuori della <seg subtype="monument" type="object" source="http://database.census.de/easydb/censusID=152490">porta Rauda</seg> ne andò in essilio in una sua
                     <lb facs="#facs_18_r1l18" n="N005"/>possessione, per ciò che dicono, secondo <bibl ref="#ov">Ovidio</bibl>, che tornando Cippo, pretore dalla guerra, gli parve di
@@ -4092,12 +4114,12 @@
                     <lb facs="#facs_20_line_1693470460019_72" n="N002"/>10</fw>
          </div>
       
-         <div xml:id="p20_1">
+         <div type="entry" xml:id="r20_1">
            <head facs="#facs_20_TextRegion_1693470234455_30">
                     <lb facs="#facs_20_line_1693476906864_130" n="N001"/>
                     <placeName ref="#ravenna">RAVENNA</placeName>,</head>
                 <ab facs="#facs_20_TextRegion_1693470267994_35">
-                    <lb facs="#facs_20_line_1693476906863_129" n="N001"/>i greci <placeName ref="#ravenna">ΡΑΒΕΝΝΑ</placeName>, altra mente detta <placeName ref="#ravenna">ΒΗΡΥΤΙΟΣ ΡΟΥΕΝΝΑΝ</placeName>, secondo referisce <bibl>Hermippo presso di</bibl>
+                    <lb facs="#facs_20_line_1693476906863_129" n="N001"/>i greci <placeName ref="#ravenna">ΡΑΒΕΝΝΑ</placeName>, altra mente detta <placeName ref="#ravenna">ΒΗΡΥΤΙΟΣ ΡΟΥΕΝΝΑΝ</placeName>, secondo referisce <bibl ref="#hermipp">Hermippo</bibl> presso di
                     <lb facs="#facs_20_TextRegion_1693470267994_35_tl_2" n="N002"/>
                     <bibl>Stephano nelle cose d'Italia</bibl> et così <bibl ref="#dion_hal_ant_rom">Dionysio Halicarnasseo nell'archeologia de romani</bibl> et l'appella <placeName ref="#ravenna">ΡΑΒΕΝΝΟΝ</placeName> et il nome populare
                     <lb facs="#facs_20_TextRegion_1693470267994_35_tl_3" n="N003"/>
@@ -4113,7 +4135,7 @@
                     <lb facs="#facs_20_TextRegion_1693470267994_35_tl_13" n="N013"/>pelasgi l'habitarono vi si ingerirono et essi cacciati da tyrrheni hetrusci, rimase privata della gente greca non
                     <lb facs="#facs_20_TextRegion_1693470267994_35_tl_14" n="N014"/>di meno vi rimase il nome di <placeName ref="#ravenna">Berytio Ruenna</placeName> et di poi venne la voce di <placeName ref="#ravenna">Ravenna</placeName> o <placeName ref="#ravenna">Rabenna</placeName>. Fu detta <placeName ref="#ravenna">Ruen<lb facs="#facs_20_TextRegion_1693470267994_35_tl_15" n="N015" break="no"/>na</placeName> dalla causa de fiumi che'l luogo ove è situata rompevano nel mare, poscia mutata la U nell' A è stata detta
                     <lb facs="#facs_20_TextRegion_1693470267994_35_tl_16" n="N016"/>
-                    <placeName ref="#ravenna">Ravenna</placeName>, come la chiamano <bibl ref="#strab">Strabone</bibl>, <bibl ref="#pli">Plinio</bibl>, <bibl ref="#dionys_per">Dionysio Afro</bibl> et <bibl>Plinio</bibl>. Situata nella ottava regione di
+                    <placeName ref="#ravenna">Ravenna</placeName>, come la chiamano <bibl ref="#strab">Strabone</bibl>, <bibl ref="#plin">Plinio</bibl>, <bibl ref="#dionys_per">Dionysio Afro</bibl> et <bibl>Plinio</bibl>. Situata nella ottava regione di
                     <lb facs="#facs_20_TextRegion_1693470267994_35_tl_17" n="N017"/>
                     <placeName ref="#italia">Italia</placeName>, copo di tutte le città sul litto <placeName ref="#adriatico">Adriatico</placeName> , archiepiscopato hodiernamente et la mette <bibl ref="#plin">Plinio</bibl> cento undici
                     <lb facs="#facs_20_TextRegion_1693470267994_35_tl_18" n="N018"/>miglia per mare discosto da <placeName ref="#ancona">Ancona</placeName> colonia marciana di Traiano. Ella fu sempre in luogo palustre et havea l'ae<lb facs="#facs_20_TextRegion_1693470267994_35_tl_19" n="N019" break="no"/>re grave, ove per la gravezza d'esso aere gli antichi vi educavano gli huomini feroci per li gladiatorij, per<lb facs="#facs_20_TextRegion_1693470267994_35_tl_20" n="N020" break="no"/>ché dalla gravezza temperassero lo ingegno ferocissimo, acciò che s'adestrassero nell'uso del schermire. Onde <unclear>I</unclear>
@@ -4122,7 +4144,7 @@
                     <lb facs="#facs_20_TextRegion_1693470267994_35_tl_23" n="N023"/>non per aere maligno, ma per uno aere che reprime i cervelli troppo fumanti, come fece Platone che
                     <lb facs="#facs_20_TextRegion_1693470267994_35_tl_24" n="N024"/>in <placeName ref="#atene">Athene</placeName> ordinò nell'aere grave la sua academia, nelli luoghi di Cimone, per ciò che i suoi tenessero
                     <lb facs="#facs_20_TextRegion_1693470267994_35_tl_25" n="N025"/>l'intelletto occupato et soggetto alle cose erudite. Dice di più <bibl ref="#strab">Strabone</bibl> ch'essa città fu edificata da thessali,
-                    <lb facs="#facs_20_TextRegion_1693470267994_35_tl_26" n="N026"/>i quali da perpetue incursioni contrastati da toscani, si partirono et fu habitata dall'umbri. Ma <bibl ref="#plin">Plinio</bibl> parti<lb facs="#facs_20_TextRegion_1693470267994_35_tl_27" n="N027" break="no"/>colarmente <bibl ref="#pli_hn_3_XV">nel libro terzo al capo quindecimo</bibl> dice che <placeName ref="#ravenna">Ravenna</placeName> fu colonia di sabini et d'essa così ne fa men<lb facs="#facs_20_line_1693470487439_85" n="N028" break="no"/>zione <bibl ref="#sil_pun_8_600_603">Silio Italico nel libro ottavo</bibl> dicendo:
+                    <lb facs="#facs_20_TextRegion_1693470267994_35_tl_26" n="N026"/>i quali da perpetue incursioni contrastati da toscani, si partirono et fu habitata dall'umbri. Ma <bibl ref="#plin">Plinio</bibl> parti<lb facs="#facs_20_TextRegion_1693470267994_35_tl_27" n="N027" break="no"/>colarmente <bibl ref="#plin_hn_3_XV">nel libro terzo al capo quindecimo</bibl> dice che <placeName ref="#ravenna">Ravenna</placeName> fu colonia di sabini et d'essa così ne fa men<lb facs="#facs_20_line_1693470487439_85" n="N028" break="no"/>zione <bibl ref="#sil_pun_8_600_603">Silio Italico nel libro ottavo</bibl> dicendo:
                     <lb facs="#facs_20_line_1693470487438_84" n="N029"/>
                     <quote ref="#sil_pun_8_600_603">QVIQVE GRAVI REMO, LIMOSIS SEGNITER VNDIS
                     <lb facs="#facs_20_TextRegion_1693470267994_35_tl_29" n="N030"/>LENTA PALVDOSAE PERSCINDVNT STAGNA RAVENNAE.
@@ -4132,14 +4154,14 @@
                 </ab>
                 <ab facs="#facs_20_TextRegion_1693471113052_92">
                     <lb facs="#facs_20_region_1693470290035_45_tl_1" n="N001"/>Ove ne mostra che in esso luogo paludoso de stagni male da navigare vi accapito Antenore profugo da <placeName ref="#troia">Troia</placeName>
-                    <lb facs="#facs_20_region_1693470290035_45_tl_2" n="N002"/>et ne venne da <placeName ref="#ravenna">Ravenna</placeName> all'<placeName>Euganea</placeName> regione ch'è dove è <placeName ref="#padova">Padua antenoria</placeName>. Secondo scrive <bibl ref="#pli">Plinio</bibl> <placeName ref="#ravenna">Raven<lb facs="#facs_20_region_1693470290035_45_tl_3" n="N003"/>na</placeName> fu discosto da <placeName ref="#altino">Altino</placeName> cento venti miglia, come narra <bibl>nel trattato del pado</bibl>, et nella decima regione <placeName ref="#altino">Altino</placeName> pone nella
+                    <lb facs="#facs_20_region_1693470290035_45_tl_2" n="N002"/>et ne venne da <placeName ref="#ravenna">Ravenna</placeName> all'<placeName>Euganea</placeName> regione ch'è dove è <placeName ref="#padova">Padua antenoria</placeName>. Secondo scrive <bibl ref="#plin">Plinio</bibl> <placeName ref="#ravenna">Raven<lb facs="#facs_20_region_1693470290035_45_tl_3" n="N003"/>na</placeName> fu discosto da <placeName ref="#altino">Altino</placeName> cento venti miglia, come narra <bibl>nel trattato del pado</bibl>, et nella decima regione <placeName ref="#altino">Altino</placeName> pone nella
                     <lb facs="#facs_20_region_1693470290035_45_tl_4" n="N004"/>
                     <placeName ref="#venezia">Venetia</placeName> intra al sito ove irriga la <placeName ref="#livenza">Liquentia</placeName> et <bibl ref="#ptol">Ptolemaeo</bibl> mette il medesimo <placeName ref="#altino">Altino</placeName> infra <placeName ref="#padova">Padua</placeName> et <placeName ref="#adria">Atria</placeName>, ma
                     <lb facs="#facs_20_line_1693481725838_126" n="N005"/>questo non essendo in questo proposito per altro che per dire quanto sia da <placeName ref="#altino">Altino</placeName>
                     <lb facs="#facs_20_line_1693481731612_130" n="N006"/>città
                     <lb facs="#facs_20_line_1693481725834_125" n="N007"/>annullata <hi style="strikethrough">città</hi> che invece sua è fat<lb facs="#facs_20_region_1693470290035_45_tl_6" n="N008" break="no"/>ta <placeName ref="#venezia">Venetia</placeName> da <placeName ref="#ravenna">Ravenna</placeName>. È stata celebrata per le buone ranocchie come dicono questi versi di <bibl ref="#mart">Martiale</bibl> in tal
                     <lb facs="#facs_20_line_1693481820140_149" n="N009"/>sententia volendo la burla nelle sue argutie
-                    <lb facs="#facs_20_line_1693481826139_155" n="N010"/>tocca <placeName ref="#ravenna">Ravenna</placeName> nelle rane, come fa <bibl>
+                    <lb facs="#facs_20_line_1693481826139_155" n="N010"/>tocca <placeName ref="#ravenna">Ravenna</placeName> nelle rane, come fa <bibl ref="#sid_apoll">
                         <unclear>Apollinare</unclear>
                     </bibl>:
                     <lb facs="#facs_20_line_1693481820140_148" n="N011"/>
@@ -4171,7 +4193,7 @@
                     <lb facs="#facs_21_r1l8" n="N012"/>ha dato materia a molti d'altri oppenioni et sono stati alcuni ch'essa sia fatta delle reliquie di <placeName ref="#spina">Spina</placeName> città,
                     <lb facs="#facs_21_r1l9" n="N013"/>colonia de pelasgi, ch'era sul <placeName ref="#po">Pado</placeName> fiume nella parte del <placeName ref="#deltapo">Messanico Spinetico</placeName> che fu edifico di Diomede, secondo
                     <lb facs="#facs_21_r1l10" n="N014"/>
-                    <bibl ref="#pli">Plinio</bibl>, delli thesori di Delpho. Il che <bibl>Dionysio</bibl> et <bibl ref="#strab">Strabone</bibl> confermano essere così stata <placeName>Spina</placeName> edificata et anchora
+                    <bibl ref="#plin">Plinio</bibl>, delli thesori di Delpho. Il che <bibl>Dionysio</bibl> et <bibl ref="#strab">Strabone</bibl> confermano essere così stata <placeName>Spina</placeName> edificata et anchora
                     <lb facs="#facs_21_r1l11" n="N015"/>al tempo loro mancata, onde eglino non dicendo che di <placeName ref="#spina">Spina</placeName> fusse fatta <placeName ref="#ravenna">Ravenna</placeName> non è da credere alli moderni
                     <lb facs="#facs_21_r1l12" n="N016"/>che credono che <placeName ref="#spina">Spina</placeName> facesse <placeName ref="#ravenna">Ravenna</placeName>, pure avegna come si vuole <placeName ref="#ravenna">Ravenna</placeName> confinava con lo contato
                     <lb facs="#facs_21_r1l13" n="N017"/>di <placeName ref="#spina">Spina</placeName> perla contiguo paese. Donde s'ingannano per ciò che altro è <placeName ref="#ravenna">Ravenna</placeName> et altro è <placeName ref="#spina">Spina</placeName>, ambidue città
@@ -4204,7 +4226,7 @@
                     <lb facs="#facs_22_line_1640765588320_59" n="N001"/>14
                     <lb facs="#facs_22_line_1640765593053_64" n="N002"/>11</fw>
                 <ab facs="#facs_22_TextRegion_1643802039785_972" type="ab-continued">
-                    <lb facs="#facs_22_r1l1" n="N001"/>et in tal tempo <placeName ref="#ravenna">Ravenna</placeName> si diceva <placeName ref="#ravenna">Ruenna</placeName>. Ma nella <bibl>Chrestomatia di Epaphrodito</bibl> grammatico greco, senza di<lb facs="#facs_22_r1l2" n="N002" break="no"/>re il tempo o l'età, disse ch'essa si diceva <placeName ref="#ravenna">Ruenna</placeName>, dal consumare et portar de fiumi le inundationi molto lez<lb facs="#facs_22_r1l3" n="N003" break="no"/>zo et dal rebattere et spartire che ne faceva il mare in esso sito, ne prese tal nome sendo situata infra il mare
+                    <lb facs="#facs_22_r1l1" n="N001"/>et in tal tempo <placeName ref="#ravenna">Ravenna</placeName> si diceva <placeName ref="#ravenna">Ruenna</placeName>. Ma nella <bibl ref="epaph_">Chrestomatia di Epaphrodito</bibl> grammatico greco, senza di<lb facs="#facs_22_r1l2" n="N002" break="no"/>re il tempo o l'età, disse ch'essa si diceva <placeName ref="#ravenna">Ruenna</placeName>, dal consumare et portar de fiumi le inundationi molto lez<lb facs="#facs_22_r1l3" n="N003" break="no"/>zo et dal rebattere et spartire che ne faceva il mare in esso sito, ne prese tal nome sendo situata infra il mare
                     <lb facs="#facs_22_r1l4" n="N004"/>et il rompere de fiumi et dalli fluviali stagni combattuta in una fauce di terra. Avegna dunque che nel suo
                     <lb facs="#facs_22_r1l5" n="N005"/>principio potesse esser detta <placeName ref="#ravenna">Ruenna</placeName> et <placeName ref="#ravenna">Navenna</placeName>, non dimeno chiaramente <bibl ref="#str_geo_5">Strabone nel quinto della Geogra<lb facs="#facs_22_r1l6" n="N006" break="no"/>phia</bibl>, come si trova ancho<bibl>nella chrestomatia</bibl> fatta sopra d'esso <bibl ref="#strab">Strabo</bibl>, che <placeName ref="#ravenna">
                         <unclear>Rhuenna</unclear>
@@ -4275,9 +4297,9 @@
                     <lb facs="#facs_23_r1l27" n="N029"/>
                     <add>del mondo</add>
                     <lb facs="#facs_23_line_1639133681264_197" n="N030"/>come si
-                    <lb facs="#facs_23_r1l29" n="N031"/>ritrahe da <bibl ref="#euseb_chron">Eusebio nella chronica</bibl>, in cui <bibl ref="#lucido-cattenei">Ioanne Lucido</bibl> et <bibl ref="#pico-della-mirandola">Ioanne Pico della Mirandola</bibl> ne discorreno se<lb facs="#facs_23_r1l30" n="N032" break="no"/>guitando la oppenione di <bibl>Niceta</bibl> greco scrittore et così <bibl ref="#oros">Paulo Orosio</bibl>, il <bibl ref="#beda">Beda</bibl> et il grande <bibl>Alphonso</bibl> re di
+                    <lb facs="#facs_23_r1l29" n="N031"/>ritrahe da <bibl ref="#euseb_chron">Eusebio nella chronica</bibl>, in cui <bibl ref="#lucido-cattenei">Ioanne Lucido</bibl> et <bibl ref="#pico-della-mirandola">Ioanne Pico della Mirandola</bibl> ne discorreno se<lb facs="#facs_23_r1l30" n="N032" break="no"/>guitando la oppenione di <bibl>Niceta</bibl> greco scrittore et così <bibl ref="#oros">Paulo Orosio</bibl>, il <bibl ref="#beda">Beda</bibl> et il grande <bibl ref="#alf_x">Alphonso</bibl> re di
                     <lb facs="#facs_23_r1l31" n="N033"/>
-                    <placeName ref="#spanga">Hispania</placeName>, ma tutti con diverse discordantie trattano le loro historie, come fa <bibl>Ricobaldo</bibl> che conferma essere
+                    <placeName ref="#spanga">Hispania</placeName>, ma tutti con diverse discordantie trattano le loro historie, come fa <bibl ref="#ricc_ferrar">Ricobaldo</bibl> che conferma essere
                     <lb facs="#facs_23_r1l32" n="N034"/>
                     <placeName ref="#ravenna">Ravenna</placeName> fatta dall'hebrei. Altri discorsi che i pelasgi fussero i primi, confermano che <placeName ref="#spina">Spina</placeName> et <placeName ref="#ravenna">Ravenna</placeName>
                     <lb facs="#facs_23_r1l33" n="N035"/>essere impiedi già nell'anno ottocento trentasette nel tempo di Athyde tyrrheno venuto dalla <placeName>Maeonia</placeName>,
@@ -4858,9 +4880,7 @@
                     <lb facs="#facs_28_r2l25" n="N024"/>morte et la fortezza et pacienza nel <unclear>bene senvita</unclear>, cacciano ogni male et tanto è morte quanto l'huo<lb facs="#facs_28_r2l26" n="N025" break="no"/>mo cerchi, <unclear>icerchi</unclear> cose imperfette, et tanto è la vita quanto che'l huomo per virtù si fa immortale
                     <lb facs="#facs_28_r2l27" n="N026"/>che glorifica l'anima et il corpo per gloriosa vittoria et fama et questo vince la morte nel buono effetto
                     <lb facs="#facs_28_r2l28" n="N027"/>quanto in esso si cerca il bene, per uno buono et ultimo fine, come dicevano i gentili, nella philosophia
-                    <lb facs="#facs_28_r2l29" n="N028"/>di <bibl ref="#sol">
-                        <unclear>Solone</unclear>
-                    </bibl>, di <bibl>Socrate</bibl> et di <bibl ref="#pl">Platone</bibl> et come meglio ci ha mostrato nella passione del nostro Redempto<lb facs="#facs_28_r2l30" n="N029" break="no"/>re, i suoi santi theologi nelli santi theoremmati. Ordunque questo si vede in quattro faccie d'una base
+                    <lb facs="#facs_28_r2l29" n="N028"/>di<unclear>Solone</unclear>, di Socrate et di Platone et come meglio ci ha mostrato nella passione del nostro Redempto<lb facs="#facs_28_r2l30" n="N029" break="no"/>re, i suoi santi theologi nelli santi theoremmati. Ordunque questo si vede in quattro faccie d'una base
                     <lb facs="#facs_28_r2l31" n="N030"/>requadrata.
             </ab>
                 <figure>
@@ -5015,9 +5035,7 @@
                 <fw type="running-head" place="top" facs="#facs_32_region_1695291845970_4641">
                     <lb facs="#facs_32_line_1695291849446_4644" n="N001"/>DI <placeName ref="#ravenna">RAVENNA</placeName>
                 </fw>
-         </div>
-      
-         <div>
+         <div type="sub-entry" xml:id="r32_1">
            <head facs="#facs_32_TextRegion_1693219334014_683">
                     <lb facs="#facs_32_line_1693219334162_685" n="N001"/>
                     <placeName ref="#classe">RAVENNATIO</placeName>, </head>
@@ -5065,8 +5083,11 @@
                     <lb facs="#facs_32_r1l42" n="N015"/>maravigliosissima a considerare che tanta grandezza de romani sia risoluta et spenta et li porti insieme sia<lb facs="#facs_32_r1l43" n="N016" break="no"/>no guasti, che poco o niente d'essi si trovano vestiggi et, se noi non havessemo vedute alcune superbe reliquie
                     <lb facs="#facs_32_r1l44" n="N017"/>et gli scritti in marmo, ne pararebbe che quello che i scrittori dicono fussero favole, ma nel vero essi non n'hanno
                     <lb facs="#facs_32_r1l45" n="N018"/>detto abbastanza di sì alta possanza. Havea esso <placeName ref="#classe">porto Ravennatio</placeName> un superbissimo <seg subtype="monument" type="object">phareglione o torre della
-                    <lb facs="#facs_32_r1l46" n="N019"/>notturna scorta</seg> che dava segno col fuoco di notte ai naviganti<unclear>et</unclear> hora è puro fatto diserto et insicuro litto
-                    <lb facs="#facs_32_r1l47" n="N020"/>et <placeName ref="#ravenna">Ravenna</placeName> dunque è stata famosa sotto quattro nomi: in <placeName ref="#ravenna">Berytio</placeName>, in <placeName ref="#ravenna">Ruenna</placeName> et <placeName ref="#ravenna">Ravenna</placeName> et <placeName ref="#ravenna">Navenna</placeName> et 
+                    <lb facs="#facs_32_r1l46" n="N019"/>notturna scorta</seg> che dava segno col fuoco di notte ai naviganti<unclear>et</unclear> hora è puro fatto diserto et insicuro litto.
+                     </ab>
+                </div>
+                     <ab>
+                    <lb facs="#facs_32_r1l47" n="N020"/>Et <placeName ref="#ravenna">Ravenna</placeName> dunque è stata famosa sotto quattro nomi: in <placeName ref="#ravenna">Berytio</placeName>, in <placeName ref="#ravenna">Ruenna</placeName> et <placeName ref="#ravenna">Ravenna</placeName> et <placeName ref="#ravenna">Navenna</placeName> et 
                     <lb facs="#facs_32_r1l48" n="N021"/>per la classe ravennatia romana. Fu <placeName ref="#ravenna">Ravenna</placeName> mancando l'imperio governata dall'exarchato di sei huomini,
                     <lb facs="#facs_32_r1l49" n="N022"/>invece delli decurioni et dell'augustali et del maestro augustale, ch'erano sei huomini sotto d'Augusto, sotto no<lb facs="#facs_32_r1l50" n="N023" break="no"/>mi di V̄Ī VIRI AVGVSTALI et col loro magistro. Così poscia nel tempo moderno, mutata la parola de <unclear>seiamviri</unclear> augusta<lb facs="#facs_32_r1l51" n="N024" break="no"/>li, fu con la voce greca chiamati l'altri ufficiali exarchi, come dicono il <bibl>Platina</bibl> et gli altri moderni auttori che <unclear>del</unclear>
                     <lb facs="#facs_32_r1l52" n="N025"/>exarcato scriveno. Uno dei quali fu questo <seg subtype="monument" type="object" source="https://database.census.de/#/detail/224279">Aurelio Valentiniano exarcho, padre di Aurelio Ianuario, a cui fece lo
@@ -6119,6 +6140,8 @@
                     <lb facs="#facs_43_r4l5" n="N005"/>vittorie delle classe o armata romana che quivi havea la stattione della napagia, l'arsenale, l'armamentario et por<lb facs="#facs_43_r4l6" n="N006" break="no"/>to ornatissimo, secondo significano l'intagli di gran spesa delle preciose et nobili spire in cui non manco diligenza alcuna di
                     <lb facs="#facs_43_r4l7" n="N007"/>gentilezza d'opera.
             </ab>
+            <figure/>
+            <figure/>
                 <ab facs="#facs_43_r5">
                     <lb facs="#facs_43_r5l1" n="N001"/>Similmente di marmo nella medesimo chiesa si vedono raccolti alcuni superbi <seg subtype="sculpture" type="object" source="https://database.census.de/#/detail/225464">capitelli di degnissima inventione, anchor
                     <lb facs="#facs_43_r5l2" n="N002"/>essi della buona arte et proprieta delle cose convenevoli compositi d'ordine</seg> et sibene ordinati che i suoi simboli, assai<lb facs="#facs_43_r5l3" n="N003"/>chiaramente mostrano, esser stati capitelli delle
@@ -6133,6 +6156,7 @@
                     <lb facs="#facs_43_r5l17" n="N017"/>terra et la signoria delle nationi sottoposta
                     <lb facs="#facs_43_r5l18" n="N018"/>al grande imperio.
             </ab>
+             <figure/>
                 <pb facs="#facs_44" n="44" xml:id="img_0044"/>
                 <fw type="page-number" facs="#facs_44_TextRegion_1643803371620_1211" place="top">
                     <lb facs="#facs_44_line_1640192155835_1499" n="N001"/>25
@@ -6188,32 +6212,32 @@
             <pb facs="#facs_45" n="45" xml:id="img_0045"/>
          </div>
       
-         <div xml:id="p45_1">
+         <div type="entry" xml:id="r45_1">
            <head facs="#facs_45_TextRegion_1695052989465_2537">
                     <lb facs="#facs_45_line_1695052989563_2540" n="N001"/>RAURACI,</head>
                 <ab facs="#facs_45_TextRegion_1695052989465_2536">
-                    <lb facs="#facs_45_line_1695052989563_2539" n="N001"/>ΡΑΥΡΑΚΟΙ, sono populi della <placeName ref="#galliabel">Gallia belgica</placeName>, secondo dice <bibl ref="#pli_hn_4_XVII">Plinio nel libro quarto al capo decimosettimo</bibl>
+                    <lb facs="#facs_45_line_1695052989563_2539" n="N001"/>ΡΑΥΡΑΚΟΙ, sono populi della <placeName ref="#galliabel">Gallia belgica</placeName>, secondo dice <bibl ref="#plin_hn_4_XVII">Plinio nel libro quarto al capo decimosettimo</bibl>
                     <lb facs="#facs_45_r1l2" n="N002"/>de quali è detto in <placeName ref="#augst">Rauraco</placeName> città. I quali anticamente si mostrarono arditi et animosi nella guerra per loro difesa
                     <lb facs="#facs_45_r1l3" n="N003"/>combattendo contra romani et sono detti anchora galli comati.
             </ab>
          </div>
       
-         <div>
+         <div type="entry" xml:id="r45_2">
            <head facs="#facs_45_TextRegion_1695052995415_2544">
                     <lb facs="#facs_45_line_1695052995506_2546" n="N001"/>
                     <placeName ref="#augst">RAURACO</placeName>,</head>
                 <ab facs="#facs_45_TextRegion_1695052995415_2543">
                     <lb facs="#facs_45_line_1695052995506_2547" n="N001"/>
-                    <placeName ref="#augst">Rauraca</placeName>, <placeName ref="#augst">Rauracum</placeName>, è città della <placeName ref="#gallia">Gallia comata</placeName>, nella parte di rauraci populi sudetti<ptr target="#p45_1"/> che alcuni raurici
+                    <placeName ref="#augst">Rauraca</placeName>, <placeName ref="#augst">Rauracum</placeName>, è città della <placeName ref="#gallia">Gallia comata</placeName>, nella parte di rauraci populi sudetti<ptr target="#r45_1"/> che alcuni raurici
                     <lb facs="#facs_45_r1l5" n="N002"/>gli scrivono senza l'ultima A, ΡΑΥΡΙΚΟΙ, che sono nationi galliche bellicose alli confini di sequari et dell'heluetij.
-                    <lb facs="#facs_45_r1l6" n="N003"/>La cui città per essere stata dedutta colonia de cavaglieri romani <bibl ref="#pli_hn_4_XVII">Plinio, nel libro quarto al capo decimo</bibl>, la
+                    <lb facs="#facs_45_r1l6" n="N003"/>La cui città per essere stata dedutta colonia de cavaglieri romani <bibl ref="#plin_hn_4_XVII">Plinio, nel libro quarto al capo decimo</bibl>, la
                     <lb facs="#facs_45_r1l7" n="N004"/>chiama <placeName ref="#augst">Rauraco</placeName> equestre colonia et da essa sono appellati i rauracensi equestri et si dice <placeName ref="#augst">Rauraca</placeName> colonia
                     <lb facs="#facs_45_r1l8" n="N005"/>et rauriaci le cose d'essa <placeName ref="#augst">Rauracum</placeName> sottoposte, come le dicono i greci ΡΑΥΡΑΚΩΝ et ΡΑΥΡΙΑΚΟΙ et, nel singulare,
                     <lb facs="#facs_45_r1l9" n="N006"/>ΡΑΥΡΑΚΕΥΣ, et si dicono rauracensium et rauracense nel singulare et nel numero del più et singularmente an<lb facs="#facs_45_r1l10" n="N007" break="no"/>cora rauraceno et si possono dire rauraci et rauraceini nell'uso populare.
             </ab>
          </div>
       
-         <div>
+         <div type="entry" xml:id="r45_3">
            <head facs="#facs_45_TextRegion_1695053005574_2551">
                     <lb facs="#facs_45_line_1695053005680_2553" n="N001"/>
                     <placeName>RAXIMAGABI</placeName>,</head>
@@ -6223,17 +6247,17 @@
             </ab>
          </div>
       
-         <div>
+         <div type="entry" xml:id="r45_4">
            <head facs="#facs_45_TextRegion_1695053014547_2558">
                     <lb facs="#facs_45_line_1695053014653_2560" n="N001"/>REATINI,</head>
                 <ab facs="#facs_45_TextRegion_1695053014547_2557">
                     <lb facs="#facs_45_line_1695053014653_2561" n="N001"/>reatineis, sono populi d'<placeName ref="#italia">Italia</placeName> di <placeName ref="#rieti">Reate</placeName>, città de sabini, posti nel mezzo d'<placeName ref="#italia">Italia</placeName> in una bella vista
                     <lb facs="#facs_45_r1l14" n="N002"/>d'uno generoso paese per onde irriga il <placeName ref="#velino">Velino</placeName> fiume. Chiamansi hoggidì rietini dal nome corrotto della
-                    <lb facs="#facs_45_r1l15" n="N003"/>città che invece di <placeName ref="#rieti">Reate</placeName> dicono <placeName ref="#rieti">Rieti</placeName>, posta quarantamiglia discosto da <placeName ref="#roma">Roma</placeName>, nella <placeName>via Quinctia Traia<lb facs="#facs_45_line_1690452569808_1132" n="N004" break="no"/>na</placeName>, di cui <bibl ref="#pli_hn_3_XII">Plinio fa menzione nel libro terzo al capo duadecimo</bibl>, ove accusa essere i suoi populi molti.
+                    <lb facs="#facs_45_r1l15" n="N003"/>città che invece di <placeName ref="#rieti">Reate</placeName> dicono <placeName ref="#rieti">Rieti</placeName>, posta quarantamiglia discosto da <placeName ref="#roma">Roma</placeName>, nella <placeName>via Quinctia Traia<lb facs="#facs_45_line_1690452569808_1132" n="N004" break="no"/>na</placeName>, di cui <bibl ref="#plin_hn_3_XII">Plinio fa menzione nel libro terzo al capo duadecimo</bibl>, ove accusa essere i suoi populi molti.
             </ab>
          </div>
       
-         <div>
+         <div type="entry" xml:id="r45_6">
            <head facs="#facs_45_TextRegion_1695053021816_2565">
                     <lb facs="#facs_45_line_1695053021910_2568" n="N001"/>REATINO,</head>
                 <ab facs="#facs_45_TextRegion_1695053021816_2564">
@@ -6248,7 +6272,7 @@
                     <lb facs="#facs_46_line_1642407829714_119" n="N002"/>23</fw>
          </div>
       
-         <div>
+         <div type="entry" xml:id="r46_1">
            <head facs="#facs_46_TextRegion_1693226341033_1146">
                     <lb facs="#facs_46_line_1693226341150_1149" n="N001"/>
                     <placeName ref="#rieti">REATE</placeName>,</head>
